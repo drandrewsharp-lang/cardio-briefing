@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-01",
+ "label": "Tuesday 1 December 2026",
+ "format": 2,
+ "journals": [
+  "Circulation",
+  "Circulation: Cardiovascular Interventions"
+ ],
+ "window": {
+  "start": "2026-11-30",
+  "end": "2026-12-01",
+  "basis": "PubMed entry date 30 Nov–1 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-01T09:08",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "Circulation": {
+   "pubmed_in_window": 7,
+   "included": 1
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 1,
+   "included": 1
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "NEJM": {
+   "pubmed_in_window": 6,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 7,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 9,
+   "included": 0
+  }
+ },
+ "n_papers": 2,
+ "n_interventional": 1,
+ "n_general": 1,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Long-Term Outcomes of Balloon Angioplasty for Native Aortic Coarctation in 3- to 12-Month-Old Infants.",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-11-30",
+   "pmid": "43109199",
+   "doi": "10.1161/circinterventions.126.017290",
+   "link": "https://doi.org/10.1161/circinterventions.126.017290",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43109199/",
+   "short_title": "long-term results of balloon angioplasty for coarctation in infants",
+   "summary": "No abstract is available for this research letter, so no results are reported here. From The Hospital for Sick Children in Toronto, Fitzgerald, Benson and Chaturvedi report long-term outcomes of balloon angioplasty for native aortic coarctation in infants aged 3 to 12 months, that is, beyond the neonatal period. The letter builds on the centre's 2020 report in the same journal on this procedure in this age group, which is its first reference.",
+   "abstract_available": false,
+   "study_type": "Research letter (no abstract)",
+   "also_in": [],
+   "critique": "Without an abstract, only the design can be judged. Best: long follow-up of a catheter alternative to surgery in an age group where data are scarce, from an experienced paediatric centre. Weakest: it is a single-centre retrospective series with no surgical comparator. For context, the related 2020 report described 68 infants, with freedom from reintervention of 81% at 10 years and femoral artery thrombosis in 9%, but noted that most had not had cross-sectional imaging, so the true rate of late aneurysm was uncertain. Relevance to adult interventional practice is limited. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "Circulation: Cardiovascular Interventions (the centre's 2020 report, related)",
+     "title": "Balloon Angioplasty for Native Aortic Coarctation in 3- to 12-Month-Old Infants",
+     "url": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.120.008938",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 2,
+   "title": "Virtual, Remote, and Hybrid Cardiac Rehabilitation: A Scientific Statement From the American Heart Association.",
+   "journal": "Circulation",
+   "date": "2026-11-30",
+   "pmid": "43109217",
+   "doi": "10.1161/cir.0000000000001494",
+   "link": "https://doi.org/10.1161/cir.0000000000001494",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43109217/",
+   "short_title": "virtual, remote and hybrid cardiac rehabilitation",
+   "summary": "This American Heart Association Scientific Statement, from Beatty and colleagues, updates the 2019 statement on home-based cardiac rehabilitation. Terminology has shifted to virtual (real-time audio and video), remote (asynchronous, with independent exercise; telephone sessions included) and hybrid programmes. Recent studies included higher-risk and more diverse patients. In aggregate, medically supervised virtual, remote and hybrid rehabilitation is safe, improves functional capacity and quality of life comparably to in-person programmes, and beats no rehabilitation. Gaps remain on long-term outcomes and cost-effectiveness.",
+   "abstract_available": true,
+   "study_type": "AHA Scientific Statement",
+   "also_in": [],
+   "relevance": "Useful for post-PCI and post-MI referral: it supports offering virtual or hybrid rehabilitation to patients who cannot attend a hospital programme, though it adds no new trial data."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Technology-Enabled, Home-Based Cardiac Rehabilitation: Moving Beyond the Innovator's Dilemma?",
+   "journal": "Circulation",
+   "pmid": "43109205",
+   "doi": "10.1161/circulationaha.126.083669",
+   "reason": "Single-author piece (no abstract) on technology-enabled home-based cardiac rehabilitation, accompanying the AHA statement; editorials excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

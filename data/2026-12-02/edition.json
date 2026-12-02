@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-02",
+ "label": "Wednesday 2 December 2026",
+ "format": 2,
+ "journals": [
+  "Circulation",
+  "Circulation: Cardiovascular Interventions"
+ ],
+ "window": {
+  "start": "2026-12-01",
+  "end": "2026-12-02",
+  "basis": "PubMed entry date 1–2 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-02T09:04",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "Circulation": {
+   "pubmed_in_window": 2,
+   "included": 2
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 1,
+   "included": 1
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "NEJM": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 1,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 5,
+   "included": 0
+  }
+ },
+ "n_papers": 3,
+ "n_interventional": 1,
+ "n_general": 2,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Impact of Revascularization on the Fractional Flow Reserve of Adjacent, Parallel Coronary Arteries in Multivessel Disease: The ABC-FFR Study",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-12-02",
+   "pmid": null,
+   "doi": "10.1161/circinterventions.126.017309",
+   "link": "https://doi.org/10.1161/circinterventions.126.017309",
+   "pubmed_link": null,
+   "short_title": "does treating one lesion change the FFR of a parallel lesion? The ABC-FFR study",
+   "summary": "This multicentre prospective observational study enrolled patients scheduled for percutaneous coronary intervention of an index stenosis who also had at least one stenosis in an adjacent, parallel vessel, to test whether treating one lesion changes the fractional flow reserve of the other. FFR of the adjacent lesion was measured immediately before and after PCI of the index lesion. In all, 160 patients (median age 70 years, 21% female) with 170 adjacent lesions were studied. Median diameter stenosis was 90% (IQR 80% to 90%) for index lesions and 70% (IQR 60% to 80%) for adjacent lesions. Adjacent-lesion FFR moved from a median of 0.85 (IQR 0.78 to 0.90) at baseline to 0.84 (IQR 0.77 to 0.90) after index PCI (P<0.001), an estimated change of -0.01 (95% CI -0.02 to 0.00), which reclassified 11.2% of adjacent lesions. The authors conclude that revascularisation causes a significant but modest fall in the FFR of parallel lesions, too small to be relevant in clinical practice.",
+   "abstract_available": true,
+   "study_type": "Prospective multicentre observational study (NCT07314879)",
+   "also_in": [],
+   "critique": "Best: a registered, prospective, multicentre design with paired FFR measurements in the same lesions before and after PCI answers a practical cath-lab question directly. Weakest: the median shift of 0.01 is close to the measurement variability of FFR itself, yet 11.2% of lesions were reclassified, so lesions near the 0.80 threshold are where the effect matters, and the blanket 'not clinically relevant' conclusion may understate that. Measurements were immediate, there were no clinical outcomes, and the cohort was mostly male. A related earlier conference abstract from this study reported larger falls when the adjacent lesion was already significant or severe. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "European Heart Journal Supplements (conference abstract from the same study, related)",
+     "title": "Predictors for hemodynamic changes in parallel lesions following revascularization in multivessel coronary artery disease",
+     "url": "https://academic.oup.com/eurheartjsupp/article/28/Supplement_3/suag056.106/8559287",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 2,
+   "title": "Trial Eligibility Associates With Survival but Not Other Treatment Responses in Pulmonary Arterial Hypertension.",
+   "journal": "Circulation",
+   "date": "2026-12-01",
+   "pmid": "43117741",
+   "doi": "10.1161/circulationaha.126.081089",
+   "link": "https://doi.org/10.1161/circulationaha.126.081089",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43117741/",
+   "short_title": "trial eligibility and outcomes in pulmonary arterial hypertension",
+   "summary": "Using UK and French pulmonary hypertension registries, the authors tested 4,689 patients with pulmonary arterial hypertension against the entry criteria of six major drug trials, including GRIPHON, AMBITION and the sotatercept trials PULSAR and STELLAR. Overall, 49% (range 28% to 85%) would have been ineligible, most often because of an out-of-range 6-minute walk distance. Eligibility did not affect clinical worsening or, except in the GRIPHON analysis, walk distance, but trial-eligible patients had significantly better long-term survival.",
+   "abstract_available": true,
+   "study_type": "Registry cohort analysis",
+   "also_in": [],
+   "relevance": "Mainly of pulmonary hypertension interest, though it is a useful reminder that trial populations are healthier than the patients later treated, which applies equally to interventional trials."
+  },
+  {
+   "category": "general",
+   "rank": 3,
+   "title": "Pericardial Adipose Tissue Drives Cardiac Remodeling in Obesity Through Lipolysis-Dependent Macrophage Modulation.",
+   "journal": "Circulation",
+   "date": "2026-12-01",
+   "pmid": "43117744",
+   "doi": "10.1161/circulationaha.125.078089",
+   "link": "https://doi.org/10.1161/circulationaha.125.078089",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43117744/",
+   "short_title": "pericardial fat and cardiac remodelling in obesity",
+   "summary": "In this mouse study, eight weeks of high-fat diet doubled pericardial adipose tissue volume and accelerated cardiac dysfunction, hypertrophy and fibrosis after transverse aortic constriction. Removing this fat prevented remodelling, and transplanting it from obese into lean mice reproduced the damage. CD206-positive macrophages producing TGF-beta 1 were the main source, in mice and in samples from patients with heart failure, driven by sympathetic denervation and impaired beta-3 adrenergic lipolysis. Blocking TGF-beta 1 or restoring beta-3 signalling improved remodelling.",
+   "abstract_available": true,
+   "study_type": "Experimental (mouse) study with human tissue analysis",
+   "also_in": [],
+   "relevance": "Mainly of basic-science interest: it points to pericardial fat as a possible treatment target in obesity-related heart failure, with no clinical data yet."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Writing the Methods",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.054",
+   "reason": "JACC Editor's Page (Krumholz, 'Writing the Methods: Advice and Aspirations'), no abstract, not a research paper; editorials excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

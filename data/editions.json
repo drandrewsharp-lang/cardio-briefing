@@ -1,7 +1,18 @@
 {
  "app": "Cardio Briefing",
- "latest": "2026-12-02",
+ "latest": "2026-12-03",
  "editions": [
+  {
+   "date": "2026-12-03",
+   "label": "Thursday 3 December 2026",
+   "format": 2,
+   "n_papers": 3,
+   "n_interventional": 3,
+   "n_general": 0,
+   "audio": true,
+   "duration_s": 343.4,
+   "audio_bytes": 3434032
+  },
   {
    "date": "2026-12-02",
    "label": "Wednesday 2 December 2026",

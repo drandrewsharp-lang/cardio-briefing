@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-03",
+ "label": "Thursday 3 December 2026",
+ "format": 2,
+ "journals": [
+  "JACC: Cardiovascular Interventions",
+  "Circulation: Cardiovascular Interventions",
+  "JAMA Cardiology"
+ ],
+ "window": {
+  "start": "2026-12-02",
+  "end": "2026-12-03",
+  "basis": "PubMed entry date 2–3 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-03T09:01",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 3,
+   "included": 0
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 2,
+   "included": 1
+  },
+  "Circulation": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 2,
+   "included": 1
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 5,
+   "included": 1
+  },
+  "NEJM": {
+   "pubmed_in_window": 20,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 1,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 14,
+   "included": 0
+  }
+ },
+ "n_papers": 3,
+ "n_interventional": 3,
+ "n_general": 0,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Empagliflozin After Aortic Valve Replacement: The EMPAVR Randomized Clinical Trial.",
+   "journal": "JAMA Cardiology",
+   "date": "2026-12-02",
+   "pmid": "43123573",
+   "doi": "10.1001/jamacardio.2026.5399",
+   "link": "https://doi.org/10.1001/jamacardio.2026.5399",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43123573/",
+   "short_title": "empagliflozin after TAVI: the EMPAVR trial",
+   "summary": "EMPAVR, from Rigshospitalet in Copenhagen, was an investigator-initiated, double-blind, placebo-controlled randomised trial testing whether empagliflozin after TAVI improves left ventricular remodelling and symptoms. Patients with severe symptomatic aortic stenosis undergoing TAVI were randomised to empagliflozin 10 mg once daily or placebo for 6 months. The primary outcome was the change in LV mass indexed to body surface area on cardiac CT. Of 673 patients screened, 206 were randomised (mean age 79.9 years, 67% male) and 191 (92.7%) had evaluable 6-month CT. LV mass index fell by 14.9 g/m2 with empagliflozin and 11.9 g/m2 with placebo, a non-significant between-group difference of 2.03 g/m2 (95% CI -1.61 to 5.67; P=.27). There were no differences in global longitudinal strain (mean difference -0.42; 95% CI -1.39 to 0.54), NT-proBNP (adjusted ratio of change 0.95; 95% CI 0.75 to 1.20) or KCCQ-12 score (-1.33 points; 95% CI -5.44 to 2.78). The authors conclude that whether SGLT2 inhibition influences reverse remodelling after TAVI remains uncertain.",
+   "abstract_available": true,
+   "study_type": "Single-centre double-blind placebo-controlled RCT (NCT06171802)",
+   "also_in": [],
+   "critique": "Best: as AJMC's coverage notes, this is the first double-blind, placebo-controlled trial of an SGLT2 inhibitor after TAVI, filling the mechanistic gap left by the open-label DapaTAVI trial, and it used precise CT-based LV mass with 93% imaging completeness. Weakest: it was single-centre and powered for a surrogate rather than clinical events; six months may be too short for a drug effect on remodelling, adherence was lower with empagliflozin, and patients with an ejection fraction below 45% were excluded. AJMC also cautions against reading much into a diabetes subgroup signal without a significant interaction. The neutral result was first presented at ESC Congress 2026.",
+   "critique_sources": [
+    {
+     "outlet": "AJMC",
+     "title": "Empagliflozin Fails to Boost LV Mass Regression After TAVI",
+     "url": "https://www.ajmc.com/view/empagliflozin-fails-to-boost-lv-mass-regression-after-tavi",
+     "kind": "about_paper"
+    },
+    {
+     "outlet": "PACE-CME (ESC Congress 2026 presentation summary)",
+     "title": "Empagliflozin does not reduce LV mass in patients with aortic stenosis undergoing TAVI",
+     "url": "https://pace-cme.org/news/empagliflozin-does-not-reduce-lv-mass-in-patients-with-aortic-stenosis-undergoing-tavi/2488335/",
+     "kind": "about_paper"
+    }
+   ],
+   "commentary_found": true
+  },
+  {
+   "category": "interventional",
+   "rank": 2,
+   "title": "Head-to-Head Comparison of Latest Intracoronary Imaging Modalities.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-02",
+   "pmid": "43123550",
+   "doi": "10.1016/j.jcin.2026.10.021",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.021",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43123550/",
+   "short_title": "a head-to-head comparison of the latest intracoronary imaging systems",
+   "summary": "No abstract is available for this research letter, so no results are reported here. Wu, Vijayarao, Issa and colleagues report a head-to-head comparison of the newest intracoronary imaging modalities. Which imaging systems were compared, in how many patients or lesions, and on which measures cannot be confirmed without the full text. See the letter in JACC: Cardiovascular Interventions for the methods and findings.",
+   "abstract_available": false,
+   "study_type": "Research letter (no abstract)",
+   "also_in": [],
+   "critique": "Without an abstract, only the format and question can be judged. Best: direct comparisons of current-generation intravascular imaging systems are scarce, and they matter to cath labs choosing between IVUS and OCT platforms and interpreting measurements made on different systems. Weakest: a research letter carries limited methods detail, so the sample, the reference standard and whether image analysis was blinded cannot be assessed, and findings should be treated as preliminary until fuller data are available. Whether the systems were compared in the same vessels of the same patients is also unknown. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 3,
+   "title": "Predicting Outcomes in Pediatric Intraluminal Pulmonary Vein Stenosis Using a Comprehensive Standardized Catheterization Assessment: Validation of the Invasive Pulmonary Vein Score.",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-12-02",
+   "pmid": "43122376",
+   "doi": "10.1161/circinterventions.126.016777",
+   "link": "https://doi.org/10.1161/circinterventions.126.016777",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43122376/",
+   "short_title": "validating an invasive score for paediatric pulmonary vein stenosis",
+   "summary": "No abstract was available for this paper at the time of writing, so no results are reported here. Callahan, Jenkins and colleagues report an external validation of the invasive pulmonary vein score, a standardised assessment made at cardiac catheterisation that aims to predict the course of individual veins in children with intraluminal pulmonary vein stenosis. The score was derived in an earlier prospective study published in the same journal. See the full paper in Circulation: Cardiovascular Interventions for the cohort and findings.",
+   "abstract_available": false,
+   "study_type": "Research article, score validation (abstract not available)",
+   "also_in": [],
+   "critique": "Without an abstract, only the design can be judged. Best: external validation is the right next step for any prognostic score, and a standardised invasive assessment could help compare treatments in a rare, aggressive disease where outcome data are fragmented. Weakest: pulmonary vein stenosis is rare, so validation cohorts are inevitably small, and a score built on invasive catheterisation applies only to children who already undergo it. The relevance to adult interventional practice is limited. Longer follow-up of individual veins will also matter. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "Circulation: Cardiovascular Interventions (earlier derivation study, related)",
+     "title": "Predicting Outcomes in Pediatric Intraluminal Pulmonary Vein Stenosis Using a Comprehensive Standardized Catheterization Assessment: A Prospective Study",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40654078/",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Bilateral Radial \"Clothesline\" Wire-Assisted Retrieval of a Jailed Coronary Guiding Catheter During Tall-in-Tall TAV-in-TAV.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": "43123549",
+   "doi": "10.1016/j.jcin.2026.10.016",
+   "reason": "Technique/case-type report (bailout retrieval of a jailed guiding catheter during TAV-in-TAV), no abstract; case reports excluded"
+  },
+  {
+   "title": "Novel Transcatheter Mitral Repair With a Subvalvular Spacer Device After Failed Transcatheter Mitral Edge-to-Edge Repair",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": null,
+   "doi": "10.1016/j.jcin.2026.09.023",
+   "reason": "Short report of a novel subvalvular spacer device after failed TEER, no abstract; first-in-human/case-type item excluded (when in doubt, leave out)"
+  },
+  {
+   "title": "A Hybrid Surgical-Transcatheter Approach for Failed Bioprosthetic Valves",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": null,
+   "doi": "10.1016/j.jcin.2026.11.003",
+   "reason": "Short technique/case-type item on a hybrid surgical-transcatheter approach, no abstract; case reports excluded (when in doubt, leave out)"
+  },
+  {
+   "title": "From Intent to Implementation",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": null,
+   "doi": "10.1016/j.jcin.2026.10.018",
+   "reason": "No abstract and a non-research title; perspective/viewpoint-type piece excluded (when in doubt, leave out)"
+  },
+  {
+   "title": "DANFLU-2-A Nested Clinical Trial of Influenza Vaccine Dose and Cardiovascular Outcomes.",
+   "journal": "JAMA Cardiology",
+   "pmid": "43123593",
+   "doi": "10.1001/jamacardio.2026.4910",
+   "reason": "Two-author editorial (Casadei, Curfman) accompanying the DANFLU-2 secondary analysis; editorials excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

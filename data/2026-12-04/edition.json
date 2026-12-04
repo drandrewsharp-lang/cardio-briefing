@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-04",
+ "label": "Friday 4 December 2026",
+ "format": 2,
+ "journals": [
+  "JACC",
+  "JACC: Cardiovascular Interventions",
+  "Circulation",
+  "Circulation: Cardiovascular Interventions"
+ ],
+ "window": {
+  "start": "2026-12-03",
+  "end": "2026-12-04",
+  "basis": "PubMed entry date 3–4 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-04T09:05",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 1,
+   "included": 1
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 6,
+   "included": 2
+  },
+  "Circulation": {
+   "pubmed_in_window": 2,
+   "included": 1
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 1,
+   "included": 1
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "NEJM": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 19,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 7,
+   "included": 0
+  }
+ },
+ "n_papers": 5,
+ "n_interventional": 4,
+ "n_general": 1,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Cause-Specific Prognostic Impact of Residual Mitral Regurgitation After Transcatheter Edge-to-Edge Repair: 5-Year Outcomes From the OCEAN-Mitral Registry.",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-12-03",
+   "pmid": "43128289",
+   "doi": "10.1161/circinterventions.126.017185",
+   "link": "https://doi.org/10.1161/circinterventions.126.017185",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43128289/",
+   "short_title": "residual MR after TEER by cause: 5-year OCEAN-Mitral data",
+   "summary": "Using the prospective, multicentre Japanese OCEAN-Mitral registry, this study asked whether residual mitral regurgitation after edge-to-edge repair matters differently by MR cause. It included 915 patients with degenerative, ventricular functional or atrial functional MR. The primary end point was all-cause death or heart failure hospitalisation at 5 years. Residual MR of 1+ or less at discharge was achieved in 76.7% of patients, and MR of 2+ or less was maintained in 91.8% of surviving patients with echocardiography at 5 years. Residual MR of 1+ or less was linked to lower adjusted risk overall (HR 0.60, 95% CI 0.52 to 0.70), but the association differed by cause (P for interaction 0.019): stronger in degenerative and atrial functional MR, attenuated in ventricular functional MR. Among 882 patients with conventional acute procedural success, 1+ or less still beat exactly 2+ after adjustment (HR 0.63, 95% CI 0.51 to 0.78), again varying by cause. The authors argue for cause-specific interpretation of results.",
+   "abstract_available": true,
+   "study_type": "Prospective multicentre registry, 5-year follow-up (UMIN000023653)",
+   "also_in": [],
+   "critique": "Best: five-year outcomes from consecutive, prospectively enrolled patients with serial echocardiography are rare for TEER, and the message that an 'acceptable' 2+ result is not equivalent to 1+ is directly useful at the table. It echoes the 5-year MITRA-PRO registry (related), which also linked residual MR to late mortality. Weakest: this is observational, so residual MR may partly mark less favourable anatomy or sicker patients rather than cause events. Procedures date from 2018 to 2019 at 19 Japanese centres, so devices, techniques and body size may differ from current European practice, and 5-year echocardiography exists only for survivors. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "Circulation: Cardiovascular Interventions (full text)",
+     "title": "Cause-Specific Prognostic Impact of Residual Mitral Regurgitation After Transcatheter Edge-to-Edge Repair: 5-Year Outcomes From the OCEAN-Mitral Registry",
+     "url": "https://www.ahajournals.org/doi/full/10.1161/CIRCINTERVENTIONS.126.017185",
+     "kind": "full_text"
+    },
+    {
+     "outlet": "JACC: Cardiovascular Interventions (MITRA-PRO 5-year, related)",
+     "title": "Residual Mitral Regurgitation as a Long-Term Predictor of Mortality After Mitral TEER",
+     "url": "https://www.jacc.org/doi/10.1016/j.jcin.2026.06.034",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 2,
+   "title": "Moderate Aortic Stenosis With At-Risk Features.",
+   "journal": "JACC",
+   "date": "2026-11-01",
+   "pmid": "43130528",
+   "doi": "10.1016/j.jacc.2026.10.069",
+   "link": "https://doi.org/10.1016/j.jacc.2026.10.069",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43130528/",
+   "short_title": "moderate aortic stenosis with at-risk features in real-world practice",
+   "summary": "Ongoing trials are testing TAVR in moderate aortic stenosis with at-risk features, but how common these features are in practice was unknown. This study used the egnite Registry (14,859,523 patients at 48 US institutions) to identify patients with moderate or severe AS on echocardiography from January 2022. At-risk features followed the PROGRESS trial criteria: valve-related symptoms, LVEF below 60%, diastolic dysfunction grade 2 or more, stroke volume index below 35 mL per m2, atrial fibrillation or elevated natriuretic peptides. Of 53,994 patients, 35,343 (65.5%) had moderate AS, and 78.7% of these had at least one at-risk feature. Two-year mortality was 9.0% (95% CI 8.1% to 9.9%) for moderate AS without at-risk features, 20.1% (19.5% to 20.7%) with them, and 23.5% (22.7% to 24.3%) for severe AS; heart failure hospitalisation was 21.9%, 44.6% and 54.8%, both significant (P<0.0001). Progression to severe AS was similar with or without at-risk features (28.2% vs 26.3%). The authors support risk-based stratification of moderate AS.",
+   "abstract_available": true,
+   "study_type": "Retrospective multicentre EHR registry cohort",
+   "also_in": [],
+   "critique": "Best: a very large, contemporary cohort using exactly the PROGRESS definitions, with competing-risk methods, gives a real-world denominator for that trial, in which TCTMD reported TAVI cut death or heart failure events from 23.9% to 16.7% (related). Weakest: EHR data with symptoms from diagnosis codes and no core-laboratory echo; features such as atrial fibrillation, low ejection fraction and raised natriuretic peptides also mark comorbidity, and similar progression suggests excess risk may not be valve-driven. egnite's press release says Edwards Lifesciences funded the analysis. Catherine Otto's NEJM editorial on PROGRESS, quoted by TCTMD, warns TAVR is not for most moderate AS. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "TCTMD (PROGRESS trial, related)",
+     "title": "PROGRESS: TAVI Is Effective, Safe in Moderate AS With At-Risk Features",
+     "url": "https://www.tctmd.com/news/progress-tavi-effective-safe-moderate-risk-features",
+     "kind": "related"
+    },
+    {
+     "outlet": "egnite (data provider press release, not independent)",
+     "title": "Majority of Patients with Moderate Aortic Stenosis Carry Features Linked to Twice the Risk of Death, egnite Registry Study Finds",
+     "url": "https://egnitehealth.com/majority-of-patients-with-moderate-aortic-stenosis-carry-features-linked-to-twice-the-risk-of-death-egnite-registry-study-finds/",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 3,
+   "title": "Continuous Aspiration Thrombectomy With Blood Return for Intermediate-Risk Pulmonary Embolism: ENGULF Study Results.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-03",
+   "pmid": "43130538",
+   "doi": "10.1016/j.jcin.2026.09.029",
+   "link": "https://doi.org/10.1016/j.jcin.2026.09.029",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43130538/",
+   "short_title": "aspiration thrombectomy with blood return for pulmonary embolism: ENGULF",
+   "summary": "ENGULF was a prospective, multicentre, single-arm study of the Helo continuous aspiration thrombectomy system, which adds an orbital agitator to break up thrombus and an integrated blood return system, in intermediate-risk pulmonary embolism. It enrolled 130 patients at 19 US centres: 90 treated without and 40 with blood return. Primary endpoints were reduction in RV-to-LV ratio and major adverse events at 48 hours. Mean age was 62 years and 44% were women. Mean RV-to-LV ratio fell from 1.5 to 1.1, a mean reduction of 0.43 (26%). Device-related major adverse events occurred in 0.8% at 48 hours. In 11 patients, histology found organised thrombus in 91% of clots. Blood return cut median procedural blood loss from 340 mL (IQR 250 to 425) to 10 mL (IQR 0 to 30), a 97% reduction (P<0.001), with comparable efficacy. Bench testing showed lower plasma-free haemoglobin than a comparator device, with no clinical haemolysis-related complications. The authors conclude the approach is safe and effective.",
+   "abstract_available": true,
+   "study_type": "Prospective multicentre single-arm IDE study",
+   "also_in": [],
+   "critique": "Best: a prospective multicentre device study with prespecified 48-hour endpoints that tackles a real limitation of large-bore aspiration, blood loss. SCAI's coverage of the SCAI 2026 presentation judged efficacy and safety comparable to the earlier EXTRACT-PE and FLARE device trials, and called the blood return system potentially a major step forward, allowing a larger-bore catheter without the usual blood-loss trade-off. Weakest: there is no randomised comparator, either anticoagulation alone or another device; RV-to-LV ratio at 48 hours is a surrogate; and the blood return cohort was small and non-randomised, possibly benefiting from later operator experience. Clinical outcomes beyond 48 hours remain unproven.",
+   "critique_sources": [
+    {
+     "outlet": "SCAI (coverage of SCAI Scientific Sessions 2026)",
+     "title": "Clinical Outcomes of Blood Return During Continuous Aspiration Mechanical Thrombectomy for Pulmonary Embolism: Full Comparative Safety and Efficacy Analysis from ENGULF",
+     "url": "https://www.scai.org/clinical-outcomes-blood-return-during-continuous-aspiration-mechanical-thrombectomy-pulmonary",
+     "kind": "about_paper"
+    }
+   ],
+   "commentary_found": true
+  },
+  {
+   "category": "interventional",
+   "rank": 4,
+   "title": "Wenckebach Rate Identifies More Low-Risk Patients After Transcatheter Aortic Valve Replacement Than a Binary Pacing Result.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-03",
+   "pmid": "43130534",
+   "doi": "10.1016/j.jcin.2026.10.035",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.035",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43130534/",
+   "short_title": "Wenckebach rate to triage conduction risk after TAVR",
+   "summary": "No abstract is available for this short report, so no results are reported here. Egoavil, Wazni and colleagues from the Cleveland Clinic group examine whether the atrial pacing rate at which Wenckebach block appears after TAVR identifies more low-risk patients than a simple yes-or-no result of post-procedure rapid atrial pacing. See the paper in JACC: Cardiovascular Interventions for the cohort and findings.",
+   "abstract_available": false,
+   "study_type": "Short report (no abstract available)",
+   "also_in": [],
+   "critique": "Without an abstract, only the question can be judged. Best: post-TAVR atrial pacing is quick, uses the temporary wire already in place, and the group's earlier JACC: Cardiovascular Interventions study (related) found pacing-induced Wenckebach predicted pacemaker need, with a 98.7% negative predictive value when absent. Grading by rate could safely send more patients home early. Weakest: the earlier work came from two experienced centres, the test cannot be used in atrial fibrillation, and a graded threshold needs external validation across valve types before it can guide monitoring or discharge. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "JACC: Cardiovascular Interventions (earlier study, related)",
+     "title": "The Utility of Rapid Atrial Pacing Immediately Post-TAVR to Predict the Need for Pacemaker Implantation",
+     "url": "https://www.jacc.org/doi/10.1016/j.jcin.2020.01.215",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "2026 ACC/AHA/HFSA/SCAI Advanced Training Statement on Critical Care Cardiology: A Report of the ACC Competency Management Committee.",
+   "journal": "Circulation",
+   "date": "2026-12-03",
+   "pmid": "43131319",
+   "doi": "10.1161/cir.0000000000001497",
+   "link": "https://doi.org/10.1161/cir.0000000000001497",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43131319/",
+   "short_title": "the 2026 training statement on critical care cardiology",
+   "summary": "No abstract is available for this document, so no findings are reported here. This 2026 ACC/AHA/HFSA/SCAI Advanced Training Statement, from the ACC Competency Management Committee and chaired by Michael Solomon, co-published in Circulation and JACC, sets out the competencies expected of cardiologists completing advanced training in critical care cardiology. It covers cardiovascular and general critical care, procedural skills, leadership, scholarship, and the faculty, facilities and multidisciplinary teams that training programmes need.",
+   "abstract_available": false,
+   "study_type": "ACC/AHA/HFSA/SCAI advanced training statement (no abstract)",
+   "also_in": [
+    {
+     "journal": "JACC",
+     "doi": "10.1016/j.jacc.2026.09.003",
+     "link": "https://doi.org/10.1016/j.jacc.2026.09.003"
+    }
+   ],
+   "relevance": "Mainly of interest for cardiac intensive care staffing and training; it is US-based but relevant to Irish units planning dedicated CICU consultant roles alongside shock and MCS services."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "A Novel 1-Shot Kissing Drug-Coated Balloon Technique for Percutaneous Coronary Intervention in Bifurcation Lesions.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": "43130537",
+   "doi": "10.1016/j.jcin.2026.10.022",
+   "reason": "Short technique item (one-shot kissing DCB technique for bifurcations), five authors, no abstract; case-based technique reports excluded (when in doubt, leave out)"
+  },
+  {
+   "title": "The Evolution of Training for Today's Cardiac Intensive Care Unit.",
+   "journal": "Circulation",
+   "pmid": "43131305",
+   "doi": "10.1161/circulationaha.126.083559",
+   "reason": "Two-author perspective (Berlacher, Damp) accompanying the critical care cardiology training statement; editorials excluded"
+  },
+  {
+   "title": "Balloon Angioplasty vs Aggressive Medical Management for Symptomatic Intracranial Atherosclerotic Stenosis: A Secondary Analysis of the BASIS Randomized Clinical Trial.",
+   "journal": "JAMA",
+   "pmid": "43131011",
+   "doi": "10.1001/jama.2026.23893",
+   "reason": "Intracranial atherosclerotic stenosis angioplasty (BASIS secondary analysis): stroke/neurointervention, not cardiology"
+  },
+  {
+   "title": "What Is Acute Ischemic Stroke?",
+   "journal": "JAMA",
+   "pmid": "43130995",
+   "doi": "10.1001/jama.2026.24159",
+   "reason": "JAMA patient page on acute ischaemic stroke: not research and not cardiology"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

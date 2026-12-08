@@ -1,0 +1,717 @@
+{
+ "date": "2026-12-08",
+ "label": "Tuesday 8 December 2026",
+ "format": 2,
+ "journals": [
+  "Circulation"
+ ],
+ "window": {
+  "start": "2026-12-04",
+  "end": "2026-12-08",
+  "basis": "PubMed entry date 4–8 Dec 2026 inclusive (no 7 Dec edition, so the window was widened); Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-08T09:10",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 1,
+   "included": 0
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "Circulation": {
+   "pubmed_in_window": 12,
+   "included": 1
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "NEJM": {
+   "pubmed_in_window": 4,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 3,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 17,
+   "included": 0
+  }
+ },
+ "n_papers": 1,
+ "n_interventional": 0,
+ "n_general": 1,
+ "papers": [
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association.",
+   "journal": "Circulation",
+   "date": "2026-12-07",
+   "pmid": "43146459",
+   "doi": "10.1161/cir.0000000000001487",
+   "link": "https://doi.org/10.1161/cir.0000000000001487",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43146459/",
+   "short_title": "an AHA statement on imaging immune-mediated myocardial inflammation",
+   "summary": "This American Heart Association scientific statement addresses immune-mediated myocardial inflammation, a shared injury pathway across autoimmune, infectious, ischaemic, haemodynamic and toxic conditions that drives adverse remodelling, arrhythmias and heart failure. Arguing that no single test captures the disease, it sets out how multimodality imaging, combined with biomarkers of injury, wall stress and inflammation, improves diagnosis, risk stratification and follow-up, with endomyocardial biopsy still needed in selected patients. It reports no new trial data.",
+   "abstract_available": true,
+   "study_type": "AHA scientific statement (evidence synthesis and expert consensus)",
+   "also_in": [],
+   "relevance": "Mainly of interest for imaging and general cardiology, though useful when working up suspected myocarditis or MINOCA-type presentations after a normal angiogram."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Delayed Pulmonary Artery Pseudoaneurysm After Balloon Pulmonary Angioplasty",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": null,
+   "doi": "10.1016/j.jcin.2026.09.034",
+   "reason": "Single-case report/image (delayed pulmonary artery pseudoaneurysm after balloon pulmonary angioplasty), no abstract; case reports excluded"
+  },
+  {
+   "title": "A Delayed Post-Myocardial Infarction Ventricular Septal Defect Diagnosed More Than 6 Months After Initial Infarct.",
+   "journal": "Circulation",
+   "pmid": "43147915",
+   "doi": "10.1161/circulationaha.126.081826",
+   "reason": "Single-case report/image (delayed post-MI ventricular septal defect), no abstract; case reports excluded"
+  },
+  {
+   "title": "Will a Hole in the Heart Fill a Hole in Treatment of Patients With Heart Failure?",
+   "journal": "Circulation",
+   "pmid": "43147914",
+   "doi": "10.1161/circulationaha.126.081919",
+   "reason": "Editorial perspective (Litwin, Zile, Lindenfeld et al) on interatrial shunting in heart failure; editorials excluded"
+  },
+  {
+   "title": "Holiday Heart: Diagnosis and Contributing Etiologies.",
+   "journal": "Circulation",
+   "pmid": "43147911",
+   "doi": "10.1161/circulationaha.126.080680",
+   "reason": "Circulation 'Clinician Lighthouse' (two-author, 3-page clinical practice piece on holiday heart), no abstract, not original research; when in doubt, leave out"
+  },
+  {
+   "title": "Phase 1, Two-Part, Multiple Ascending Dose Study of HTX-001 In Adults and Participants With Nonobstructive Hypertrophic Cardiomyopathy: Safety, Tolerability, PK/PD and Target Engagement",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.020",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Large Language Models to Distinguish Explained From Actionable Gaps in Guideline-Directed Therapy for Chronic Kidney Disease",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.075",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Gene therapy clinical and natural history studies for debilitating inherited cardiomyopathies",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.022",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Lipoprotein (a) is associated with impaired natural killer (NK) cell function and impaired mitochondrial homeostasis",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.083",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Eplontersen and Outcomes in the CARDIO-TTRansform Trial: Prespecified Time-to-First Event and Win Statistics Analyses",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.069",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Use of Artificial Intelligence in the Electronic Health Record to Ascertain Outcomes, Estimate Treatment Effects, and Conduct 25-year Follow-up of the COURAGE Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.072",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Sex-Specific Observed Event Rates in Relation to Trial-Level Estimates in Contemporary Cardiovascular Trials: a Systematic Review",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.062",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Randomized, double-Blind, placebo-Controlled, parallel-Group, multicenter study to evaluate the safety and efficacy of 2 dose levels of the oral ghrelin receptor agonist AC01 over 12 Weeks in patients with chronic advanced heart failure with reduced ejection fraction (HFrEF)",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.035",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Large language model–based adjudication of specific causes of death in cardiovascular clinical trials",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.073",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Registry-to-randomization: A Multicenter Heart Failure Registry as Epidemiological Infrastructure for an HFrEF Polypill Trial in Sri Lanka",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.099",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Real-world comparative effectiveness of evolocumab versus ezetimibe in adults with atherosclerotic cardiovascular disease: a U.S. active-comparator new-user study",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.059",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Efficacy and safety of survodutide for the treatment of obesity in adults without diabetes: primary results from the SYNCHRONIZE-1® phase 3 trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.050",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Expanding Evidence of Cardiovascular Outcomes Trials for Tirzepatide, Semaglutide, and Dulaglutide to Patients Without Atherosclerotic Cardiovascular Disease",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.108",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Flagged lipid abnormalities and impact on guideline-based lipid management: the FLAG lipid study",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.060",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Loop diuretic use and longitudinal trajectories in obstructive hypertrophic cardiomyopathy treated with mavacamten",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.021",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Real-world Initiation, Persistence, and Target Trial Emulation of GLP-1 Receptor Agonist Therapy in Adults with Atherosclerotic Cardiovascular Disease and Overweight or Obesity",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.106",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Eplontersen and Outpatient Worsening Heart Failure in Transthyretin Amyloid Cardiomyopathy: The CARDIO-TTRansform Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.003",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Design of CALIBRATE-HF: a phase 2 trial of the CaMKII inhibitor CRD-4730 in patients with heart failure with reduced ejection fraction",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.037",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "High Prevalence of Coronary Inflammation Despite Low hsCRP in Clinically Stable Post-Myocardial Infarction Patients",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.120",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Weight-adjusted proteomic signature of bimagrumab versus semaglutide in obesity (BELIEVE): rationale for HFpEF",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.036",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Survodutide and cardiovascular outcomes in obesity: results from the SYNCHRONIZE®-CVOT trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.052",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "The BENEFIT-HF Trial: Barostim-Enabled Neurohormonal Intervention for Improving Treatment of Heart Failure",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.033",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Bivalent RSV Prefusion F Protein-based Vaccine and Cardiovascular Outcomes in a General Adult Population: A Prespecified Analysis of the DAN-RSV Randomized Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.110",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Epicardial adipose tissue in type 2 diabetes is associated with cardiac remodelling and ectopic adiposity: potential implications for clinical trials",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.027",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Beyond Vasodilation in PAH: The EPIMODE Phase IIb Design to Evaluate CS1 and its Potential Disease Modifying Effects",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.044",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "HLA-C*05:01 is Significantly Associated with Transaminase Elevations Following Dosing with Nexiguran Ziclumeran: An Opportunity for Precision Medicine",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.068",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Effects of siRNA-Mediated Profound FXI Inhibition on ex Vivo Coagulation and Platelet Function in Patients with Chronic Coronary Artery Disease: Vortosiran Phase 2a Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.113",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Cardiovascular-Kidney-Liver-Metabolic Syndrome in Heart Failure with Reduced and Preserved Ejection Fraction",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.098",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Enrichment criteria for clinical outcomes trials among patients with CKD and type 2 diabetes",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.025",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Prognostic Enrichment Beyond Albuminuria for Kidney Outcome Trials",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.089",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Lipoprotein(a) Composition and Coronary Plaque Phenotypes: Insights from the Essence-TIMI 73b Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.078",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Patient perspectives on the gene therapy clinical studies of umiposgene parvec (AB-1002) for heart failure: a plain language abstract",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.039",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Three-year follow-up of the first-in-human trial of umiposgene parvec (AB-1002) in non-ischemic heart failure",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.091",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Baseline Left Ventricular Ejection Fraction and Response to Cardiac Microcurrent Therapy: An Exploratory Pooled Analysis",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.094",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Dynamic Treatment Effect Modification of Eplontersen by Background Stabilizer Therapy and NAC stage in ATTR-CM: Insights from CARDIO-TTRansform",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.034",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Beyond Lp(a) Concentration: Multidomain Phenotyping of Recurrent Cardiovascular Risk and Modeled Lp(a) Lowering in Established Coronary Artery Disease",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.079",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Cardiovascular outcomes, all-cause readmission burden, and risk factors following type 1 acute myocardial infarction: a real-world United States claims database study",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.046",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Targeting NLRP3 Inflammasome Signalling in Clonal Haematopoiesis and Coronary Artery Disease: A Randomised Phase 2a Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.084",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Acute Pericarditis in Older Adults: Presentation, Inflammatory Profile and Recurrence in A Real-World Cohort",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.061",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "A Four-Category Definition of Worsening Renal Function Improves Prognostic Discrimination Beyond Binary Thresholds in Heart Failure With Reduced Ejection Fraction: An Individual Patient Data Analysis of EPHESUS, EMPHASIS-HF, and RALES",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.096",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Risk of Stroke and TIA With Pulsed Field Compared With Radiofrequency Ablation for Atrial Fibrillation",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.081",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Carotid Baroreceptor Activation Therapy vs. Usual Care in Patients with Resistant Hypertension to Four Antihypertensive Medications Including Spironolactone: A Multicenter, Open-Label, Blinded Endpoint Randomized Controlled Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.101",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Artificial Intelligence Enabled Multidomain Echocardiography For Monitoring Disease Progression In Transthyretin Cardiac Amyloidosis",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.066",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Safety and Dose Exploration of Autologous Mitochondrial Transplantation for No-option Critical Limb Ischaemia: A Randomized Early-Phase Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.015",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "THRV-1268, an Oral Selective SGK1 Inhibitor, Advances to Phase 2a ASPIRE-HF: Human Genetic and Translational Evidence and Phase 1 Findings",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.042",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Explainable deep learning for pediatric 12-lead electrocardiograms: attributions align with clinical interpretation criteria",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.007",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Efficacy and safety of enlicitide, an oral PCSK9 inhibitor, across BMI groups and in participants using GLP-1 receptor agonists: a pooled analysis of the Phase 3 CORALreef Lipids and HeFH trials",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.011",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "EQ-5D-3L functional dimensions define patient-reported phenotypes for risk stratification and response to echocardiographic screening: a secondary analysis of the OPT-PACE trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.093",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "From Amyloid Deposition to Myocardial Response: Understanding the Biology of Cardiac Amyloidosis",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.067",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Optimising First-in-Human Clinical Trial Designs to Inform the Development of Gene Therapies for Cardiomyopathies",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.019",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Medication Burden and Clinical Outcomes in ATTR-CM: A Secondary Analysis of CARDIO-TTRansform",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.004",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "When Can Patients Safely Resume Fasting After PCI? Evidence From a Multicenter Prospective Study",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.056",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Participant Demographic Representation and Its Association with Primary Outcome Results and Downstream Impact of Major Cardiovascular Trials",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.111",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Using a Large Language Model for Case Discovery in Transthyretin Cardiac Amyloidosis",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.070",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Kidney Disease-Related Health Status Impairment Across the Spectrum of Cardio-Kidney-Metabolic Syndrome",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.024",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Aficamten Improves Myocardial Energetics, Perfusion and Oxygenation in Symptomatic Obstructive Hypertrophic Cardiomyopathy within 12 Weeks",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.087",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Discrepancies between assumed and observed event rates and effect sizes in heart failure trials: a systematic review",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.040",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Title Page",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/s0735-1097(26)10493-8",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Targeting the Endotrophin Adipokine Axis in Obesity-Associated HFpEF: The PRV-101 Clinical Development Program",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.041",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Survodutide in adults with obesity and metabolic dysfunction--associated steatotic liver disease: SYNCHRONIZE®-MASLD, a randomized, double-blind, placebo-controlled phase 3 trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.049",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Charting the path to Phase 3 for the oral NLRP3 inhibitor ruvonoflast: anti-inflammatory activity and safety data across the clinical development program",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.013",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "One-Time Gene Editing With Nexiguran Ziclumeran for ATTR Amyloidosis With Cardiomyopathy: 24-Month Outcomes",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.12.001",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Mode of Death in Heart Failure with Reduced Ejection Fraction: A Review of Landmark Trials From the Heart Failure Collaboratory",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.032",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Harmonisation of native cardiac T1 mapping across MRI scanners: a reference-based approach for multi-centre cardiovascular trials",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.017",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Survodutide, a glucagon receptor/GLP-1 receptor dual agonist, for weight reduction in adults with obesity and type 2 diabetes (T2D): the SYNCHRONIZE®-2 randomized phase 3 clinical trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.051",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Accuracy of effect size estimates and sex specific treatment effect in contemporary cardiovascular randomized trials: a systematic review",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.058",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Adrenal hormone imbalance and cardiovascular risk: a real-world analysis of serum cortisol and aldosterone levels, and outcomes",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.063",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "A Non-Invasive Hemodynamic-Guided Strategy to Prevent Heart Failure Decompensation: 12-Month Outcomes of a Single-Arm Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.095",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "GFORCE-2: A phase 2b randomized study of the oral NEK7 degrader MRT-8102 in patients with coronary artery disease",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.012",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Quantile Time Ratios to Assess Clinical Benefits of Heart Failure Therapies Measured by Delays in Cardiovascular Outcomes: Experience from DAPA-HF and DELIVER Trials",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.097",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Effect of Apple Watch vs Control Device on Patient-Quality of Life: Results from the Heart Watch Pragmatic Randomized Controlled Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.115",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Long-term efficacy and safety of olezarsen in patients with severe hypertriglyceridemia",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.054",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Nexiguran Ziclumeran in ATTR Amyloidosis with Cardiomyopathy: Safety and Efficacy Update with a Propensity Score–Based Comparison to a Cohort from the National Amyloidosis Center",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.065",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Cardiovascular outcomes with tirzepatide in type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.028",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Initial Insights into Performance of a Novel CCTA-derived AI-Enabled Advanced CAD Staging System",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.006",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Ethnic disparities in acute myocardial infarction in the USA: a systematic review of risk factors and outcomes",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.047",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "From clinic to bench a prespecified decision framework for preclinical heart failure drug development",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.031",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Effect of Eplontersen on Disease Progression in Transthyretin Amyloid Cardiomyopathy: Insight from the CARDIO-TTRansform Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.002",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Heterogeneity of lipoprotein(a) distributions across cardiovascular phenotypes: A multi-cohort comparison with the general population",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.085",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Intensive Blood Pressure Lowering in Patients with Diabetes: An Individual Participant Data Analysis of the OPTIMAL Program",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.104",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Efficacy and Safety of Enlicitide, an Oral PCSK9 Inhibitor, in Statin-Intolerant Participants on No Background Statin Therapy in the CORALreef Lipids Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.077",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Atherosclerotic Cardiovascular and Polyvascular Disease, Outcomes, and Finerenone in HFmrEF/HFpEF: Prespecified Analysis from the FINEARTS-HF Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.030",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "The patient voice in cardiovascular gene therapy trials: insights from exit surveys in the GenePHIT study",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.038",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "AI-enabled ECG for Hypertension and Hypertensive Heart Disease: Development, External Validation, and Prognostic Value Versus Cardiac Biomarkers in SPRINT and ACCORD",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.074",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Transform-HTN Open Label Extension and Embedded Randomized Treatment Withdrawal Trial: Long-Term Effects of Lorundrostat, a Novel Aldosterone Synthase Inhibitor, in Uncontrolled Hypertension",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.103",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "Sustained Remission of Primary Aldosteronism Two Years after an Extended Course of Aldosterone Synthase Inhibition",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.102",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  },
+  {
+   "title": "\"I would like to do it if it could help somebody else\": What women weigh before joining cardiovascular clinical trials: findings from 50 international focus groups",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.057",
+   "reason": "JACC meeting-abstract supplement item (supplement D-page numbering, no abstract text; includes the issue 'Title Page'): conference abstracts excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-09",
+ "label": "Wednesday 9 December 2026",
+ "format": 2,
+ "journals": [
+  "EuroIntervention",
+  "JACC",
+  "Circulation"
+ ],
+ "window": {
+  "start": "2026-12-08",
+  "end": "2026-12-09",
+  "basis": "PubMed entry date 8–9 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-09T09:09",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 7,
+   "included": 4
+  },
+  "JACC": {
+   "pubmed_in_window": 0,
+   "included": 1
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 1,
+   "included": 0
+  },
+  "Circulation": {
+   "pubmed_in_window": 4,
+   "included": 2
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "NEJM": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 3,
+   "included": 0
+  }
+ },
+ "n_papers": 7,
+ "n_interventional": 5,
+ "n_general": 2,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial.",
+   "journal": "Circulation",
+   "date": "2026-12-08",
+   "pmid": "43152202",
+   "doi": "10.1161/circulationaha.126.083155",
+   "link": "https://doi.org/10.1161/circulationaha.126.083155",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43152202/",
+   "short_title": "iliac vein stenting for postthrombotic syndrome: 2-year quality of life in C-TRACT",
+   "summary": "This prespecified C-TRACT analysis examined 24-month patient-reported outcomes after endovascular therapy for postthrombotic syndrome. Patients with moderate or severe postthrombotic syndrome and iliac vein obstruction at 29 US centres were randomised to iliac vein stenting with 6 months of enhanced antithrombotic therapy plus standard care, or standard care alone. The first 197 patients reported quality of life every 6 months; mean age was 55.1 years. Crossover to stenting was 11.1%, and reintervention after stenting 16.5%. At 24 months, venous disease-specific VEINES-QOL scores were 63.5 versus 53.0 (adjusted difference 10.5, 95% CI 4.6 to 16.4; P<0.001) and the SF-36 physical component was 56.3 versus 51.2 (difference 5.2, 95% CI 1.5 to 8.9; P=0.006). Venous symptoms also improved (difference 7.3, 95% CI 1.0 to 13.6). Recurrent venous thromboembolism (2.1% versus 7.1%), any bleeding (15.5% versus 8.1%), major bleeding (4.1% versus 2.0%) and death did not differ between groups. The authors conclude stenting improved quality of life without significantly increasing major safety events.",
+   "abstract_available": true,
+   "study_type": "Prespecified secondary analysis of a multicentre RCT (C-TRACT, NCT03250247)",
+   "also_in": [],
+   "critique": "Best: a randomised multicentre design with validated disease-specific and generic questionnaires, and the benefit held to 24 months, which speaks to the durability question raised when the 6-month primary results appeared in NEJM. Weakest: patients knew whether they had been stented, so patient-reported outcomes are open to expectation bias, and stenting was bundled with intensified antithrombotic therapy; as TCTMD reported, the NEJM editorialists Flumignan and Nakano said this makes the two components hard to separate in the primary trial. Any bleeding was nearly twice as common, and only the first 197 patients contributed. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "TCTMD (coverage of the primary C-TRACT results in NEJM, related)",
+     "title": "C-TRACT: Iliac Vein Stenting Results Look Good in Postthrombotic Syndrome",
+     "url": "https://www.tctmd.com/news/c-tract-iliac-vein-stenting-results-look-good-postthrombotic-syndrome",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 2,
+   "title": "Crystalline versus amorphous paclitaxel-coated balloons for de novo coronary artery disease: a network meta-analysis of randomised trials.",
+   "journal": "EuroIntervention",
+   "date": "2026-12-07",
+   "pmid": "43152264",
+   "doi": "10.4244/eij-d-26-00915",
+   "link": "https://doi.org/10.4244/eij-d-26-00915",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43152264/",
+   "short_title": "crystalline versus amorphous paclitaxel-coated balloons",
+   "summary": "This network meta-analysis compared crystalline and amorphous paclitaxel-coated balloons in de novo coronary disease, and whether hydrophilic or hydrophobic excipients modify results. The primary clinical endpoint was ischaemia-driven target lesion revascularisation and the primary angiographic endpoint was late lumen loss. Twenty-one randomised trials with 3,058 balloon-treated patients were included: 2,694 treated with crystalline and 364 with amorphous devices. Target lesion revascularisation did not differ (odds ratio 1.03, 95% CI 0.44 to 2.41; P=0.945), nor did late lumen loss (mean difference -0.023 mm, 95% CI -0.109 to 0.063; P=0.605). Secondary endpoints were also comparable, including periprocedural MI (OR 1.42, 95% CI 0.57 to 3.56), any MI (OR 0.76, 95% CI 0.19 to 3.01), all-cause death (OR 1.62, 95% CI 0.29 to 9.02) and cardiovascular death (OR 1.38, 95% CI 0.18 to 10.32). No interaction by excipient property was found for either primary endpoint. The authors conclude that paclitaxel morphology alone is not a major determinant of outcomes.",
+   "abstract_available": true,
+   "study_type": "Systematic review and network meta-analysis of 21 RCTs",
+   "also_in": [],
+   "critique": "Best: a practical device question answered with randomised data only, and heterogeneity for the primary clinical endpoint was low. Weakest: the comparison is lopsided, with only 364 patients treated with amorphous balloons against 2,694 with crystalline devices, so the confidence intervals are wide: the odds ratio for revascularisation runs from less than half to more than double, and the mortality estimates are uninformative. A network meta-analysis compares devices largely indirectly, across trials with different lesions, comparators and follow-up, so no difference is not proof of equivalence. The journal's issue summary echoes the authors' view that performance reflects device and procedure combined. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "EuroIntervention (issue summary, related)",
+     "title": "20th consensus document of the European Bifurcation Club; crystalline versus amorphous coronary paclitaxel-coated balloons; combined OCT and near-infrared autofluorescence imaging; design and rationale of the COMBINE-INTERVENE Trial",
+     "url": "https://eurointervention.pcronline.com/article/20th-consensus-document-of-the-european-bifurcation-club-crystalline-versus-amorphous-coronary-paclitaxel-coated-balloons-combined-oct-and-near-infrared-autofluorescence-imaging-design-and-rationale-of-the-combine-intervene-tri",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 3,
+   "title": "Percutaneous treatment of ostial circumflex lesions: the 20th consensus document from the European Bifurcation Club.",
+   "journal": "EuroIntervention",
+   "date": "2026-12-07",
+   "pmid": "43152265",
+   "doi": "10.4244/eij-d-26-00593",
+   "link": "https://doi.org/10.4244/eij-d-26-00593",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43152265/",
+   "short_title": "the European Bifurcation Club consensus on ostial circumflex lesions",
+   "summary": "The European Bifurcation Club's 20th consensus document addresses percutaneous treatment of ostial left circumflex lesions, which are technically demanding and are the commonest site of restenosis after left main bifurcation PCI, yet have no dedicated guidance. It reviews their anatomy and histology, including the steep angle of origin, elastic recoil and focal plaque driven by low wall shear stress, and summarises outcome data across Medina patterns. IVUS and OCT are discussed from plaque characterisation and sizing to optimisation, with plaque-modification strategies for calcified lesions and procedural algorithms for each pattern. For Medina 0,0,1 left main lesions, the club recommends routine physiology and intravascular imaging. A crossover left main-to-circumflex stent with mandatory proximal optimisation is usually preferred, although the supporting evidence is observational only, with kissing balloon inflation reserved for compromise of the LAD ostium. True ostial circumflex stenting remains appropriate in selected anatomy. Drug-coated balloons are promising but investigational. It reports no new trial data.",
+   "abstract_available": true,
+   "study_type": "Consensus document (European Bifurcation Club)",
+   "also_in": [],
+   "critique": "Best: it fills a genuine gap, bringing together experienced bifurcation operators to give pattern-by-pattern algorithms for a lesion that often fails, with intravascular imaging and physiology built into decision-making. It also names the knowledge gaps. Weakest: it is expert consensus rather than evidence. The authors themselves state that the preferred crossover strategy rests solely on observational data, and that no randomised trial has compared crossover with ostial circumflex stenting, or stenting with drug-coated balloons. Routine imaging and physiology for 0,0,1 lesions also assume resources and reimbursement not every lab has. Treat it as practical guidance, not a guideline. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "EuroIntervention (issue summary, related)",
+     "title": "20th consensus document of the European Bifurcation Club; crystalline versus amorphous coronary paclitaxel-coated balloons; combined OCT and near-infrared autofluorescence imaging; design and rationale of the COMBINE-INTERVENE Trial",
+     "url": "https://eurointervention.pcronline.com/article/20th-consensus-document-of-the-european-bifurcation-club-crystalline-versus-amorphous-coronary-paclitaxel-coated-balloons-combined-oct-and-near-infrared-autofluorescence-imaging-design-and-rationale-of-the-combine-intervene-tri",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 4,
+   "title": "Clinical evaluation of a combined optical coherence tomography and near-infrared autofluorescence imaging catheter.",
+   "journal": "EuroIntervention",
+   "date": "2026-12-07",
+   "pmid": "43152266",
+   "doi": "10.4244/eij-d-26-00249",
+   "link": "https://doi.org/10.4244/eij-d-26-00249",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43152266/",
+   "short_title": "a combined OCT and near-infrared autofluorescence catheter",
+   "summary": "This prospective pilot study from Japan evaluated the safety, feasibility and imaging characteristics of a new 2.6 Fr intravascular catheter combining optical coherence tomography with near-infrared autofluorescence, or NIRAF, a signal thought to reflect inflammation and oxidative stress in plaque. Thirty-one patients undergoing PCI were enrolled: 5 with STEMI, 11 with non-STEMI and 15 with chronic coronary syndrome. Imaging was completed in 30 patients, yielding 115 pullbacks, and one ventricular fibrillation episode occurred during a pullback (0.9%). Of 15,841 frames, 98.2% were analysable. Among 67 plaques, the maximum NIRAF signal over any 4 mm segment was highest in acute coronary syndrome culprit lesions (median 258.5, IQR 41.5 to 375.1) compared with non-culprit lesions (7.6) and chronic coronary syndrome lesions (14.7; P=0.001). It was also higher in thin-cap fibroatheromas than in other plaques (194.9 versus 10.1; P<0.001). The authors conclude that combined OCT-NIRAF imaging is safe and feasible and may complement OCT morphology by flagging biologically active plaque linked to instability.",
+   "abstract_available": true,
+   "study_type": "Prospective single-arm pilot study (jRCTs032230541)",
+   "also_in": [],
+   "critique": "Best: near-complete analysable imaging and a biologically plausible signal that clearly separated culprit from non-culprit and stable plaques. In an accompanying editorial, Farouc Jaffer and Alessandro Maino place it within the case for imaging plaque biology, not just anatomy, because many anatomically high-risk plaques remain clinically silent. Weakest: 31 patients, no clinical follow-up and no comparison with existing imaging such as NIRS. Culprit lesions were imaged after the event, so a high signal may reflect thrombus or injury rather than predict future events. One ventricular fibrillation episode in 115 pullbacks also needs watching. Prospective natural-history studies will decide whether it changes practice.",
+   "critique_sources": [
+    {
+     "outlet": "EuroIntervention (accompanying editorial, Jaffer and Maino)",
+     "title": "Intracoronary optical coherence tomography-near-infrared autofluorescence imaging reveals new features of coronary atherosclerosis pathobiology",
+     "url": "https://doi.org/10.4244/eij-e-26-00016",
+     "kind": "about_paper"
+    }
+   ],
+   "commentary_found": true
+  },
+  {
+   "category": "interventional",
+   "rank": 5,
+   "title": "Microvascular resistance reserve and myocardial mass.",
+   "journal": "EuroIntervention",
+   "date": "2026-12-07",
+   "pmid": "43152261",
+   "doi": "10.4244/eij-d-26-00813",
+   "link": "https://doi.org/10.4244/eij-d-26-00813",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43152261/",
+   "short_title": "is microvascular resistance reserve independent of myocardial mass?",
+   "summary": "No abstract is available for this research correspondence, so no results are reported here. Keulards, De Bruyne, Pijls and colleagues, from Eindhoven, Nijmegen, Aalst and Lausanne, set out to test in humans whether microvascular resistance reserve, measured with continuous intracoronary thermodilution, is independent of the myocardial mass supplied by the artery, a property assumed in theory but not yet proven. Their prospective exploratory study enrolled 25 consecutive patients with angina and non-obstructive coronary arteries and compared perfusion territories of different sizes. See the full letter in EuroIntervention for the findings.",
+   "abstract_available": false,
+   "study_type": "Research correspondence, prospective exploratory study (no abstract)",
+   "also_in": [],
+   "critique": "Without an abstract, only the design can be judged. Best: it tests a key assumption behind using microvascular resistance reserve as a mass-independent index, which matters when comparing vessels and patients during the invasive work-up of angina with non-obstructive coronary arteries, and it comes from experienced physiology centres. Weakest: 25 patients is small and exploratory, how myocardial mass was estimated cannot be checked here, and a research letter gives limited methods detail. Whether the findings hold in obstructive disease or after PCI is also unknown. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "Age- and Sex-Adjusted Reference Values of Myocardial Flow Reserve From a Large Multicenter Referral Cohort for Personalized Cardiovascular Risk Assessment",
+   "journal": "JACC",
+   "date": "2026-12-08",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.1867",
+   "link": "https://doi.org/10.1016/j.jacc.2026.09.1867",
+   "pubmed_link": null,
+   "short_title": "age- and sex-adjusted reference values for PET myocardial flow reserve",
+   "summary": "Using the REFINE PET registry (24,820 patients, 12 sites), investigators derived age- and sex-adjusted percentiles of PET myocardial flow reserve and compared them with fixed thresholds such as below 2.0. Over a median 3.6 years, the 1-year hazard ratio for death, MI or heart failure hospitalisation, lowest versus highest quartile, was 3.27 (95% CI 2.80 to 3.82) in derivation, and 2.87 and 2.02 in two validation sets. Percentiles outperformed fixed thresholds, with graded risk even above 2.0.",
+   "abstract_available": true,
+   "study_type": "Retrospective multicentre registry analysis with derivation and validation (REFINE PET)",
+   "also_in": [],
+   "relevance": "Mainly of imaging interest, but it suggests a 'normal' flow reserve of 2.0 or more can still hide graded risk, which bears on how PET results are read before referral for angiography or microvascular testing."
+  },
+  {
+   "category": "general",
+   "rank": 2,
+   "title": "ACBP Drives Residual Atherosclerotic Risk by Senescence and Inflammation.",
+   "journal": "Circulation",
+   "date": "2026-12-08",
+   "pmid": "43152214",
+   "doi": "10.1161/circulationaha.126.079432",
+   "link": "https://doi.org/10.1161/circulationaha.126.079432",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43152214/",
+   "short_title": "ACBP as a lipid-independent driver of atherosclerosis",
+   "summary": "This translational study identifies acyl-coenzyme A-binding protein, ACBP, as a possible lipid-independent driver of atherosclerosis. In two human cohorts totalling 2,600 people, circulating ACBP tracked the extent of atherosclerosis independently of LDL cholesterol and other risk factors, alongside inflammatory and senescence signatures. Antibody neutralisation of ACBP in Ldlr- and Apoe-deficient mice reduced plaque burden and macrophage infiltration without changing lipids. Levels stayed high in 390 patients on lipid-lowering therapy, and Mendelian randomisation supported a possible causal role.",
+   "abstract_available": true,
+   "study_type": "Human cohorts, multi-omics, mouse experiments and Mendelian randomisation",
+   "also_in": [],
+   "relevance": "Early-stage biology of residual inflammatory risk; of limited immediate relevance to interventional practice."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Intracoronary optical coherence tomography-near-infrared autofluorescence imaging reveals new features of coronary atherosclerosis pathobiology.",
+   "journal": "EuroIntervention",
+   "pmid": "43152267",
+   "doi": "10.4244/eij-e-26-00016",
+   "reason": "Accompanying editorial (Jaffer, Maino; 2 pages) on the OCT-NIRAF paper; editorials excluded (cited as a critique source)"
+  },
+  {
+   "title": "To Know and to Act",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.057",
+   "reason": "Editor's page/editorial (Krumholz, 3 pages, no abstract); editorials excluded"
+  },
+  {
+   "title": "REFINE-ing the Threshold",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.052",
+   "reason": "Editorial comment (Brar, Patel, Murthy et al, 3 pages) on the age- and sex-adjusted MFR paper; editorials excluded"
+  },
+  {
+   "title": "Guidance for Addressing Ultraprocessed Foods in Public Policy.",
+   "journal": "Circulation",
+   "pmid": "43152225",
+   "doi": "10.1161/circulationaha.126.083869",
+   "reason": "Short two-author perspective on ultraprocessed food policy (3 references, no abstract), not original research and public-health nutrition rather than cardiology; when in doubt, leave out"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

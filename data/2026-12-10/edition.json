@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-10",
+ "label": "Thursday 10 December 2026",
+ "format": 2,
+ "journals": [
+  "Circulation: Cardiovascular Interventions",
+  "JAMA Cardiology",
+  "NEJM",
+  "JAMA"
+ ],
+ "window": {
+  "start": "2026-12-09",
+  "end": "2026-12-10",
+  "basis": "PubMed entry date 9–10 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-10T09:05",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 4,
+   "included": 0
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "Circulation": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 1,
+   "included": 1
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 6,
+   "included": 2
+  },
+  "NEJM": {
+   "pubmed_in_window": 17,
+   "included": 1
+  },
+  "The Lancet": {
+   "pubmed_in_window": 2,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 13,
+   "included": 2
+  }
+ },
+ "n_papers": 6,
+ "n_interventional": 1,
+ "n_general": 5,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Risk Factors for Infective Endocarditis Following Transcatheter Pulmonary Valve Implantation: Insights From the ENDOCPULM International Registry.",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-12-09",
+   "pmid": "43159551",
+   "doi": "10.1161/circinterventions.125.016297",
+   "link": "https://doi.org/10.1161/circinterventions.125.016297",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43159551/",
+   "short_title": "endocarditis after transcatheter pulmonary valve implantation: Melody versus SAPIEN",
+   "summary": "This retrospective analysis of the international ENDOCPULM registry sought risk factors for infective endocarditis after transcatheter pulmonary valve implantation. It included 1,200 patients treated between 2007 and 2021 at 33 centres in 13 countries, with a median age of 27 years; 340 (28.3%) received a Melody valve and 860 (71.7%) a SAPIEN valve. Sixty-five patients (5.4%) developed endocarditis, at a median of 3.0 years, and endocarditis was associated with much higher mortality (hazard ratio 20.41, 95% CI 8.45 to 49.34), particularly with Staphylococcus aureus. Cumulative incidence was 12.5% at 5 years and 29.1% at 10 years after Melody, versus 2.7% at both time points after SAPIEN (P<0.001). Independent risk factors were prior endocarditis (subdistribution HR 10.62), DiGeorge syndrome (3.31), a cardiac implantable electronic device (2.82), a higher preprocedural valve gradient (1.02), no antibiotic prophylaxis (2.30) and the Melody valve (4.17, 95% CI 1.59 to 11.11). The authors conclude that, after adjustment, Melody carries a higher endocarditis risk than SAPIEN.",
+   "abstract_available": true,
+   "study_type": "Retrospective international multicentre registry (ENDOCPULM, NCT06186258)",
+   "also_in": [],
+   "critique": "Best: this is a large multicentre series on the question, with about 3,700 patient-years of follow-up and a competing-risk analysis, and it highlights modifiable factors such as antibiotic prophylaxis alongside valve choice. Weakest: it is retrospective and non-randomised, so the valve comparison may be confounded by implant era, conduit type, outflow tract size and local prophylaxis or dental-care practice, despite adjustment. Endocarditis ascertainment may also have varied across 33 centres. The confidence interval printed for Melody in 20 to 23 mm valves looks implausible. Patients were young, with congenital disease, so relevance to adult structural practice is indirect. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+   "journal": "JAMA",
+   "date": "2026-12-09",
+   "pmid": "43159101",
+   "doi": "10.1001/jama.2026.22665",
+   "link": "https://doi.org/10.1001/jama.2026.22665",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43159101/",
+   "short_title": "the 30-year legacy of pravastatin in WOSCOPS",
+   "summary": "This 30-year follow-up of WOSCOPS linked 6,567 of 6,595 Scottish men, aged 45 to 64 with high LDL cholesterol and no prior MI, to health records after a mean 4.9 years of pravastatin 40 mg or placebo. By 20 years, 77% of survivors in both groups took statins. Pravastatin reduced MI hospitalisations by 20% (rate ratio 0.80, 95% CI 0.70 to 0.93) and cardiovascular death by 16% (0.84, 0.75 to 0.94); all-cause mortality was not significantly lower (HR 0.95).",
+   "abstract_available": true,
+   "study_type": "Long-term post-trial follow-up of a randomised clinical trial (WOSCOPS)",
+   "also_in": [],
+   "relevance": "Strong support for early primary-prevention statins and a useful talking point with hesitant patients, though of indirect interventional relevance."
+  },
+  {
+   "category": "general",
+   "rank": 2,
+   "title": "Coronary-Artery Bypass Grafting.",
+   "journal": "NEJM",
+   "date": "2026-12-09",
+   "pmid": "43159651",
+   "doi": "10.1056/nejmra2516382",
+   "link": "https://doi.org/10.1056/nejmra2516382",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43159651/",
+   "short_title": "a review of coronary-artery bypass grafting",
+   "summary": "This NEJM review summarises contemporary coronary-artery bypass grafting, the commonest cardiac operation worldwide: median sternotomy, cardiopulmonary bypass, a left internal thoracic artery to the LAD and saphenous veins to other targets. Operative mortality remains low despite older, sicker patients, but complications include MI, stroke, delirium, kidney injury, postoperative AF and wound problems. Multiple arterial grafts, no-touch vein harvesting, off-pump and minimally invasive techniques have not consistently improved outcomes. It reports no new trial data.",
+   "abstract_available": true,
+   "study_type": "Review",
+   "also_in": [],
+   "relevance": "Useful heart-team background when weighing surgery against PCI in multivessel or left main disease, including its call for better surgical results in women and non-White patients."
+  },
+  {
+   "category": "general",
+   "rank": 3,
+   "title": "Atrial Fibrillation Burden According to Genetic Risk: Post Hoc Analysis of the LOOP Randomized Clinical Trial.",
+   "journal": "JAMA Cardiology",
+   "date": "2026-12-09",
+   "pmid": "43159099",
+   "doi": "10.1001/jamacardio.2026.5570",
+   "link": "https://doi.org/10.1001/jamacardio.2026.5570",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43159099/",
+   "short_title": "genetic risk and atrial fibrillation burden in the LOOP trial",
+   "summary": "This post hoc analysis of the Danish LOOP trial examined whether a polygenic risk score for atrial fibrillation relates to AF burden on implantable loop recorders. Among 1,340 participants with a median age of 73, monitored for a median 39.3 months, 415 had adjudicated AF, with a median burden of 0.13%. Each 1-SD increase in the score was linked to 1.6-fold higher burden (95% CI 1.24 to 2.02) and more 24-hour episodes (HR 1.53, 95% CI 1.21 to 1.94).",
+   "abstract_available": true,
+   "study_type": "Post hoc analysis of a randomised clinical trial (LOOP)",
+   "also_in": [],
+   "relevance": "Mainly of electrophysiology and screening interest; exploratory, with little bearing on interventional practice."
+  },
+  {
+   "category": "general",
+   "rank": 4,
+   "title": "Anomalous Aortic Origin of a Coronary Artery.",
+   "journal": "JAMA",
+   "date": "2026-12-09",
+   "pmid": "43159068",
+   "doi": "10.1001/jama.2026.20682",
+   "link": "https://doi.org/10.1001/jama.2026.20682",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43159068/",
+   "short_title": "anomalous aortic origin of a coronary artery",
+   "summary": "No abstract is available for this JAMA Insights clinical review, so no results are reported here. Sperotto, Gräni and Newburger discuss the diagnosis and management of anomalous aortic origin of a coronary artery, a congenital anomaly in which a coronary artery arises from the wrong sinus of Valsalva and which can be associated with ischaemia and sudden death in young people. See the article in JAMA for their approach to imaging, risk assessment and treatment options.",
+   "abstract_available": false,
+   "study_type": "Clinical review (JAMA Insights, no abstract)",
+   "also_in": [],
+   "relevance": "Relevant when an anomalous coronary turns up at angiography or CT and the question is whether to operate or simply follow up."
+  },
+  {
+   "category": "general",
+   "rank": 5,
+   "title": "Sex Differences in Industry General Payments Across US Cardiology Subspecialties.",
+   "journal": "JAMA Cardiology",
+   "date": "2026-12-09",
+   "pmid": "43159081",
+   "doi": "10.1001/jamacardio.2026.5586",
+   "link": "https://doi.org/10.1001/jamacardio.2026.5586",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43159081/",
+   "short_title": "sex differences in industry payments to US cardiologists",
+   "summary": "No abstract is available for this research letter, so no results are reported here. Singh, Wong and Sahota, from the University of Illinois Chicago College of Medicine, examine whether industry general payments to US cardiologists, which range from meals and travel to consulting and speaking fees, differ between men and women across cardiology subspecialties. An accompanying editorial frames the topic as women in cardiology being in the game but not yet on a level playing field.",
+   "abstract_available": false,
+   "study_type": "Research letter (no abstract)",
+   "also_in": [],
+   "relevance": "Of professional and equity interest; no direct clinical relevance."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Atrial Fibrillation Burden-A New Metric to Evaluate Genetic Risk.",
+   "journal": "JAMA Cardiology",
+   "pmid": "43159084",
+   "doi": "10.1001/jamacardio.2026.5694",
+   "reason": "Two-author editorial (Healey, Johnson; no abstract) accompanying the LOOP AF-burden genetic analysis; editorials excluded"
+  },
+  {
+   "title": "Women in Cardiology-In the Game, but Not Yet on a Level Playing Field.",
+   "journal": "JAMA Cardiology",
+   "pmid": "43159062",
+   "doi": "10.1001/jamacardio.2026.5691",
+   "reason": "Two-author editorial (Douglas, Hayes; no abstract) accompanying the industry-payments research letter; editorials excluded"
+  },
+  {
+   "title": "JAMA Cardiology",
+   "journal": "JAMA Cardiology",
+   "pmid": null,
+   "doi": "10.1001/jamacardio.2025.3573",
+   "reason": "journal-level record, not a paper; excluded"
+  },
+  {
+   "title": "Coronary Artery Calcium Score Added to the PREVENT-ASCVD Equations.",
+   "journal": "JAMA",
+   "pmid": "43159102",
+   "doi": "10.1001/jama.2026.23303",
+   "reason": "Letter to the editor (Agatston, Naghavi, Williams) on CAC added to PREVENT; letters excluded"
+  },
+  {
+   "title": "Transthyretin Amyloid Cardiomyopathy in Gene Silencer Therapy.",
+   "journal": "JAMA",
+   "pmid": "43159096",
+   "doi": "10.1001/jama.2026.23665",
+   "reason": "Letter to the editor (Grübler, König, Verheyen) on a gene-silencer ATTR-CM meta-analysis; letters excluded"
+  },
+  {
+   "title": "The 30-Year Legacy of Statin Therapy.",
+   "journal": "JAMA",
+   "pmid": "43159070",
+   "doi": "10.1001/jama.2026.23201",
+   "reason": "Two-author editorial (Strandberg, Kivimäki; no abstract) accompanying the WOSCOPS 30-year follow-up; editorials excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

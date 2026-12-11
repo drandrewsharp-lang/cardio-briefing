@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-11",
+ "label": "Friday 11 December 2026",
+ "format": 2,
+ "journals": [
+  "JACC: Cardiovascular Interventions",
+  "Circulation"
+ ],
+ "window": {
+  "start": "2026-12-10",
+  "end": "2026-12-11",
+  "basis": "PubMed entry date 10–11 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-11T04:07",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 4,
+   "included": 1
+  },
+  "Circulation": {
+   "pubmed_in_window": 8,
+   "included": 2
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 2,
+   "included": 0
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "NEJM": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 20,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 11,
+   "included": 0
+  }
+ },
+ "n_papers": 3,
+ "n_interventional": 1,
+ "n_general": 2,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Drug-Eluting Stents Vs Drug-Coated Balloons According to Lesion Length in Femoropopliteal Disease: K-VIS ELLA Registry.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-02",
+   "pmid": "43164795",
+   "doi": "10.1016/j.jcin.2026.10.017",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.017",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43164795/",
+   "short_title": "drug-eluting stents versus drug-coated balloons by lesion length in femoropopliteal disease",
+   "summary": "This Korean multicentre K-VIS ELLA registry analysis compared 3-year outcomes of drug-eluting stents (DES) and drug-coated balloons (DCB) for femoropopliteal disease, focusing on lesion length. It included 1,489 lesions treated with DCB (n=1,142) or DES (n=347). The primary endpoint was freedom from clinically driven target lesion revascularisation (CD-TLR), using inverse probability of treatment weighting and propensity score matching. Mean age was 70.0 years and 39.3% had chronic limb-threatening ischaemia, mean lesion length was 193.9 mm, and 57.6% were TASC II C/D lesions; 14.8% of the DCB group needed bailout stenting. At 3 years, freedom from CD-TLR was similar with DCB and DES (77.0% versus 71.9%; adjusted HR 1.27, 95% CI 0.84 to 1.92; P=0.265). A significant interaction with lesion length (P for interaction <0.001): DES was associated with lower CD-TLR risk in lesions under 150 mm, whereas DCB showed lower risk in lesions of 150 mm or longer. The authors conclude that outcomes were comparable but differed by lesion length.",
+   "abstract_available": true,
+   "study_type": "Multicentre registry analysis with propensity weighting (K-VIS ELLA, NCT02748226)",
+   "also_in": [],
+   "critique": "Best: a large, contemporary real-world registry with 3-year follow-up, propensity weighting plus matching, and a practical question, since lesion length is known before device choice. Weakest: allocation was not randomised, so residual confounding by anatomy or operator preference is likely, and the length interaction comes from subgroup analysis, making it hypothesis-generating. Bailout stenting in 14.8% of DCB lesions blurs the comparison, and no stratum-specific estimates are given. An accompanying JCIN editorial by Thomas Zeller asks whether DCBs are superior in real-world TASC II C and D lesions, but its text could not be accessed. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "JACC: Cardiovascular Interventions",
+     "title": "Drug-Coated Balloons Superior to Drug-Eluting Stents in Real-World TASC II C and D Native Femoropopliteal Lesions? (editorial by Thomas Zeller; full text not accessible)",
+     "url": "https://doi.org/10.1016/j.jcin.2026.10.052",
+     "kind": "about_paper"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+   "journal": "Circulation",
+   "date": "2026-12-10",
+   "pmid": "43165698",
+   "doi": "10.1161/cir.0000000000001498",
+   "link": "https://doi.org/10.1161/cir.0000000000001498",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43165698/",
+   "short_title": "the 2026 ACC/AHA multisociety guideline on primary prevention of cardiovascular disease",
+   "summary": "This 2026 ACC/AHA multisociety guideline on the primary prevention of cardiovascular disease retires and replaces the 2019 ACC/AHA primary prevention guideline. It is aimed at clinicians guiding a wide range of populations, from children to adults of all ages, with the purpose of achieving optimal cardiovascular health and avoiding atherosclerotic cardiovascular disease across the life course. The abstract describes it as a living, working guide for cardiologists and other clinicians.",
+   "abstract_available": true,
+   "study_type": "Clinical practice guideline (co-published in JACC)",
+   "also_in": [
+    {
+     "journal": "JACC",
+     "doi": "10.1016/j.jacc.2026.08.038",
+     "link": "https://doi.org/10.1016/j.jacc.2026.08.038"
+    }
+   ],
+   "relevance": "Important background for prevention discussions with patients and families, but the abstract itself lists no specific recommendations, so the full document is needed for detail."
+  },
+  {
+   "category": "general",
+   "rank": 2,
+   "title": "A New Era of Integrated Cardiovascular Disease Primary Prevention Across the Life Course.",
+   "journal": "Circulation",
+   "date": "2026-12-10",
+   "pmid": "43165632",
+   "doi": "10.1161/circulationaha.126.083262",
+   "link": "https://doi.org/10.1161/circulationaha.126.083262",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43165632/",
+   "short_title": "a clinical primer on the 2026 primary prevention guideline",
+   "summary": "This Circulation Clinical Primer summarises the key points of the 2026 ACC/AHA multisociety primary prevention guideline. It urges starting prevention early, with comanagement across paediatric, obstetric and primary care. It recommends personalising risk assessment by life stage, sex-specific factors, risk enhancers and social drivers, using the PREVENT equations for 10- and 30-year risk and selective coronary artery calcium assessment. Heart-healthy behaviours are the foundation, with drugs generally reserved for risk factors not controlled by lifestyle alone.",
+   "abstract_available": true,
+   "study_type": "Clinical Primer (summary of the 2026 primary prevention guideline)",
+   "also_in": [],
+   "relevance": "A concise, readable overview of the new guideline, of general rather than interventional relevance."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Side-Branch Visualization on Intravascular Ultrasound Following PK Papyrus Polyurethane-Covered Stent Implantation in Bifurcation Lesions.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": "43164796",
+   "doi": "10.1016/j.jcin.2026.09.026",
+   "reason": "IVUS imaging/bench-model item with supplementary videos only, no abstract; images excluded"
+  },
+  {
+   "title": "Dual Large-Vessel Intravascular Lithotripsy to Facilitate Transcatheter Pulmonary Valve Implantation in a Calcified Conduit.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": "43164793",
+   "doi": "10.1016/j.jcin.2026.09.027",
+   "reason": "Single-case procedural report (IVL to facilitate TPVI in a calcified conduit) with videos only, no abstract; case reports excluded"
+  },
+  {
+   "title": "Implementation Over Knowledge",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": null,
+   "doi": "10.1016/j.jcin.2026.10.051",
+   "reason": "JCIN commentary ('Implementation Over Knowledge', 3 authors, no abstract) in the prevention guideline spotlight; editorials/commentaries excluded"
+  },
+  {
+   "title": "Global adoption of a new universal definition of myocardial infarction.",
+   "journal": "The Lancet",
+   "pmid": "43166526",
+   "doi": "10.1016/s0140-6736(26)02414-1",
+   "reason": "Lancet Comment (labelled [Comment] by the journal), no abstract; editorials/comments excluded"
+  },
+  {
+   "title": "Survodutide and the heart: cardiovascular safety established but MACE reduction unproven.",
+   "journal": "The Lancet",
+   "pmid": "43166499",
+   "doi": "10.1016/s0140-6736(26)02309-3",
+   "reason": "Lancet Comment (labelled [Comment], 2 authors, 2 pages), no abstract; editorials/comments excluded"
+  },
+  {
+   "title": "Primary Prevention in 2026",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.021",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Food as Medicine, Food as System",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.050",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "The First 20 Years",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.020",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Does This Guideline Travel?",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.007",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Women’s Midlife Heart Check",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.1864",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Who Cardiovascular Risk Equations Miss",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.134",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Putting PREVENT on Trial",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.078",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Prescribing Lifestyle Modification in the Era of GLP-1–Based Therapies",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.1865",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "The End of the Heart-Healthy Drink?",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.08.047",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Vaping, Nicotine, Cannabis, and the New Normalization of Cardiovascular Risk",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.015",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Prevention After Age 75",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.08.052",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Talking to a 30-Year-Old About Cardiovascular Prevention",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.140",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Primary Prevention Has Outgrown the 15-Minute Visit",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.1868",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Men’s Health as Cardiovascular Signal",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.08.048",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "2026 ACC Primary Prevention Guideline-at-a-Glance",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.056",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Obstetric History Is Cardiovascular History",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.004",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Coronary Artery Calcium After PREVENT",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.1844",
+   "reason": "JACC expert commentary/Editor's Page in the Prevention Guideline Spotlight (no abstract); editorials/commentaries excluded"
+  },
+  {
+   "title": "Primary Prevention of Cardiovascular Disease: Implementation Strategies.",
+   "journal": "Circulation",
+   "pmid": "43165702",
+   "doi": "10.1161/circulationaha.126.083266",
+   "reason": "Circulation editorial/perspective accompanying the 2026 primary prevention guideline (no abstract); editorials excluded"
+  },
+  {
+   "title": "A Unifying Approach: Why the Primary Prevention of Cardiovascular Disease Guideline Is Relevant to Brain Health.",
+   "journal": "Circulation",
+   "pmid": "43165700",
+   "doi": "10.1161/circulationaha.126.083956",
+   "reason": "Circulation editorial/perspective accompanying the 2026 primary prevention guideline (no abstract); editorials excluded"
+  },
+  {
+   "title": "Considering Childhood: Bolstering and Broadening Primary Prevention of Atherosclerotic Cardiovascular Disease Across the Life Span.",
+   "journal": "Circulation",
+   "pmid": "43165653",
+   "doi": "10.1161/circulationaha.126.083399",
+   "reason": "Circulation editorial/perspective accompanying the 2026 primary prevention guideline (no abstract); editorials excluded"
+  },
+  {
+   "title": "Primary Prevention of Cardiovascular Disease: A User's Guide to the 2026 Guideline.",
+   "journal": "Circulation",
+   "pmid": "43165648",
+   "doi": "10.1161/circulationaha.126.083264",
+   "reason": "Circulation editorial/perspective accompanying the 2026 primary prevention guideline (no abstract); editorials excluded"
+  },
+  {
+   "title": "The 2026 ACC/AHA Primary Prevention Guideline: Progress, Promise, and Practical Challenges.",
+   "journal": "Circulation",
+   "pmid": "43165645",
+   "doi": "10.1161/circulationaha.126.083295",
+   "reason": "Circulation editorial/perspective accompanying the 2026 primary prevention guideline (no abstract); editorials excluded"
+  },
+  {
+   "title": "Primary Prevention of Cardiovascular Disease: A Historical Perspective.",
+   "journal": "Circulation",
+   "pmid": "43165636",
+   "doi": "10.1161/circulationaha.126.083265",
+   "reason": "Circulation editorial/perspective accompanying the 2026 primary prevention guideline (no abstract); editorials excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

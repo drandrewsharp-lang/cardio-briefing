@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-15",
+ "label": "Tuesday 15 December 2026",
+ "format": 2,
+ "journals": [
+  "JACC: Cardiovascular Interventions",
+  "Circulation",
+  "The Lancet"
+ ],
+ "window": {
+  "start": "2026-12-14",
+  "end": "2026-12-15",
+  "basis": "PubMed entry date 14–15 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-15T04:11",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 18,
+   "included": 10
+  },
+  "Circulation": {
+   "pubmed_in_window": 7,
+   "included": 2
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "NEJM": {
+   "pubmed_in_window": 9,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 2,
+   "included": 1
+  },
+  "JAMA": {
+   "pubmed_in_window": 9,
+   "included": 0
+  }
+ },
+ "n_papers": 13,
+ "n_interventional": 10,
+ "n_general": 3,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Optical Coherence Tomography Guidance for Left Main Coronary Intervention: Results From the OCCUPI Randomized Trial.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187131",
+   "doi": "10.1016/j.jcin.2026.09.012",
+   "link": "https://doi.org/10.1016/j.jcin.2026.09.012",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187131/",
+   "short_title": "OCT versus angiography guidance for left main PCI in the OCCUPI trial",
+   "summary": "This prespecified subgroup analysis of the OCCUPI randomised trial asked whether optical coherence tomography (OCT) guidance improves outcomes over angiography guidance in left main PCI. Of the 1,604 OCCUPI patients with complex lesions, 229 underwent left main PCI: 113 assigned to OCT guidance and 116 to angiography guidance. The primary endpoint was the 1-year composite of cardiac death, myocardial infarction, stent thrombosis and ischaemia-driven target-vessel revascularisation. At 1 year, the primary endpoint occurred in 5.3% with OCT versus 13.8% with angiography (HR 0.37, 95% CI 0.14 to 0.94; P=0.037). Myocardial infarction was less frequent with OCT (2.7% versus 10.3%; HR 0.25, 95% CI 0.07 to 0.87; P=0.030), and target-vessel revascularisation trended lower (4.4% versus 11.2%; HR 0.38, 95% CI 0.14 to 1.07; P=0.067). Periprocedural myocardial infarction and contrast-induced nephropathy were similar. The authors conclude that OCT guidance was associated with a significantly lower primary endpoint rate, supporting its clinical benefit in left main PCI.",
+   "abstract_available": true,
+   "study_type": "Prespecified subgroup analysis of a randomised trial (OCCUPI, NCT03625908)",
+   "also_in": [],
+   "critique": "Best: randomisation is preserved within a prespecified subgroup, the endpoints are hard and clinically relevant, and OCT has been studied far less than IVUS in the left main. Weakest: only 229 patients and few events, so the confidence intervals are wide and the effect size is probably inflated; the trial was not powered for this subgroup, the MI difference drives the result, and follow-up is only 1 year. On the parent trial, Pablo Lamelas told TCTMD it was 'good news, but not big news'. An accompanying JCIN editorial by Nieves Gonzalo and colleague could not be accessed. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "JACC: Cardiovascular Interventions (accompanying editorial, Gonzalo and Nardi; full text not accessible)",
+     "title": "Shedding Light on the Left Main",
+     "url": "https://doi.org/10.1016/j.jcin.2026.10.027",
+     "kind": "about_paper"
+    },
+    {
+     "outlet": "TCTMD (coverage of the parent OCCUPI trial, related)",
+     "title": "OCCUPI: OCT Guidance Improves Outcomes in Complex PCI",
+     "url": "https://www.tctmd.com/news/occupi-oct-guidance-improves-outcomes-complex-pci",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 2,
+   "title": "Comparison of 1- Versus 2-Stent Strategy for Bifurcation Lesions in Complex and High-Risk Indicated Patients.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187133",
+   "doi": "10.1016/j.jcin.2026.09.031",
+   "link": "https://doi.org/10.1016/j.jcin.2026.09.031",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187133/",
+   "short_title": "one versus two stents for bifurcation lesions in complex high-risk patients",
+   "summary": "This propensity score-matched analysis pooled two large prospective Korean bifurcation PCI registries, COBIS II and COBIS III, to compare 1-stent and 2-stent strategies in complex and high-risk indicated patients (CHIP), defined by strict patient- and lesion-level high-risk features beyond the bifurcation anatomy. Among 1,410 matched patients, 705 received a 1-stent strategy and 705 a 2-stent strategy. The primary endpoint was target lesion failure (TLF) at 5 years: cardiac death, myocardial infarction (MI) or clinically driven target lesion revascularisation (TLR). At 5 years, TLF was lower with 1 stent (7.7% versus 14.0%; HR 0.58, 95% CI 0.42 to 0.80; P<0.001), driven by less clinically driven TLR (4.4% versus 10.7%; HR 0.40, 95% CI 0.26 to 0.61; P<0.001). Cardiac death (2.3% versus 2.6%; HR 0.92, 95% CI 0.43 to 1.96) and MI (2.1% versus 2.4%; HR 0.88, 95% CI 0.44 to 1.74) were similar. The authors conclude that 1 stent was associated with lower 5-year TLF without more cardiac death or MI.",
+   "abstract_available": true,
+   "study_type": "Propensity score-matched analysis of two prospective registries (COBIS II, NCT01642992; COBIS III, NCT03068494)",
+   "also_in": [],
+   "critique": "Best: a large matched cohort from two prospective, dedicated bifurcation registries, 5-year follow-up, and a well-defined high-risk population of the kind often under-represented in trials. Weakest: it is observational, so operators probably chose 2 stents for harder anatomy, such as longer or more diseased side branches, and propensity matching cannot fully remove that bias; a difference driven almost entirely by repeat revascularisation fits this. The abstract gives no detail on 2-stent technique, side-branch lesion length or intravascular imaging, which randomised trials such as DKCRUSH-V show can change the answer. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 3,
+   "title": "Antithrombotic Therapy in Patients With Atrial Fibrillation After TAVR: A Prespecified Analysis of ENVISAGE-TAVI AF.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187137",
+   "doi": "10.1016/j.jcin.2026.10.019",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.019",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187137/",
+   "short_title": "adding antiplatelet therapy to anticoagulation for AF after TAVR",
+   "summary": "This prespecified analysis of ENVISAGE-TAVI AF, a prospective, randomised, open-label trial of edoxaban versus vitamin K antagonists (VKAs) in patients with atrial fibrillation (AF) after successful TAVR, compared oral anticoagulation with versus without concomitant on-treatment antiplatelet therapy (APT). Outcomes were net adverse clinical events (NACE), all-cause death, any stroke, ischaemic stroke, major bleeding and major gastrointestinal bleeding, assessed with marginal structural models and inverse propensity weighting. Of 1,377 patients given at least one anticoagulant dose, 824 (59.8%) received APT and 553 (40.2%) did not; median follow-up was 557 days. Concomitant APT was associated with higher risks of NACE (HR 1.49, 95% CI 1.12 to 2.00), major bleeding (HR 2.27, 95% CI 1.51 to 3.42) and major gastrointestinal bleeding (HR 2.56, 95% CI 1.45 to 4.51), with no other differences. Edoxaban versus VKA results matched the main trial, with excess bleeding on edoxaban, regardless of APT. The authors conclude that APT added bleeding without lowering death or thromboembolic risk.",
+   "abstract_available": true,
+   "study_type": "Prespecified analysis of a randomised open-label trial (ENVISAGE-TAVI AF)",
+   "also_in": [],
+   "critique": "Best: prespecified, drawn from a large randomised trial with adjudicated endpoints, and analysed with causal methods rather than a simple comparison. The message fits POPular TAVI, where adding antiplatelet therapy to anticoagulation increased bleeding without ischaemic benefit. Weakest: antiplatelet therapy itself was not randomised, so sicker patients, for example those with recent PCI, may have received it, and residual confounding remains. The open-label design and a median follow-up of about 18 months leave the analysis underpowered for stroke and death, and the abstract does not separate aspirin from P2Y12 inhibitors or single from dual therapy. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 4,
+   "title": "Life Expectancy in Patients With Aortic Stenosis Undergoing Transcatheter Aortic Valve Replacement.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187139",
+   "doi": "10.1016/j.jcin.2026.10.026",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.026",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187139/",
+   "short_title": "loss of life expectancy after TAVR in the SwissTAVI registry",
+   "summary": "Using the nationwide, prospective SwissTAVI registry, this study quantified the loss in life expectancy after successful transfemoral TAVR compared with the age-, sex- and calendar year-specific Swiss general population. It included 13,651 consecutive patients with native severe aortic stenosis treated between February 2011 and December 2023. Loss in life expectancy was the difference between expected and observed restricted mean survival time, truncated at 5, 8 and 10 years. There were 4,999 deaths over 38,963 patient-years (median follow-up 4.5 years). Mean loss in life expectancy was 0.29 years (95% CI 0.26 to 0.32) at 5 years, 0.84 years (0.78 to 0.90) at 8 years and 1.28 years (1.20 to 1.36) at 10 years. The loss was largest in younger patients and smallest in older ones, and greater with high surgical risk, cardiovascular and non-cardiovascular comorbidities, and extra-valvular cardiac damage. The authors conclude that observed life expectancy after successful TAVR did not fully converge with that of the general population.",
+   "abstract_available": true,
+   "study_type": "Nationwide prospective registry analysis (SwissTAVI, NCT01368250)",
+   "also_in": [],
+   "critique": "Best: a nationwide, prospective, all-comers registry of more than 13,000 patients with population-referenced survival, which is easier to explain to patients than relative risks. That younger patients lose the most life expectancy matters as TAVR moves into younger, lower-risk groups. Weakest: only successful transfemoral procedures were included, which flatters TAVR; with a median follow-up of 4.5 years, the 8- and 10-year estimates rest on relatively few patients; and without a surgical or untreated comparator, the lost years cannot be attributed to the valve rather than to comorbidity or the extent of cardiac damage at treatment. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 5,
+   "title": "Transatlantic Interdisciplinary Reappraisal of Carotid Artery Stenting in Asymptomatic Patients Following the CREST-2 Trials.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187129",
+   "doi": "10.1016/j.jcin.2026.09.014",
+   "link": "https://doi.org/10.1016/j.jcin.2026.09.014",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187129/",
+   "short_title": "a reappraisal of carotid stenting for asymptomatic stenosis after CREST-2",
+   "summary": "This transatlantic, interdisciplinary review reappraises carotid artery stenting (CAS) for asymptomatic carotid stenosis after the CREST-2 trials. The authors note that the role of carotid revascularisation had been questioned as optimal medical therapy (OMT) improved. In the CREST-2 stenting trial, CAS plus OMT was superior to OMT alone for the primary endpoint of periprocedural stroke or death, or ipsilateral ischaemic stroke, at 4 years in 1,245 patients with high-grade (70% or more) asymptomatic stenosis. In the parallel surgical trial (n=1,240), carotid endarterectomy did not show superiority over OMT. The authors conclude that, in selected patients with suitable anatomy, transfemoral CAS with embolic protection has a role in stroke prevention in the era of contemporary OMT, with low complication rates across age groups, helped by mandatory imaging of the aortic arch and supra-aortic vessels and by operator competence. They call for revised guidelines and a controlled, multidisciplinary expansion of CAS, with operator training and quality control.",
+   "abstract_available": true,
+   "study_type": "Expert review (interdisciplinary, transatlantic)",
+   "also_in": [],
+   "critique": "Best: an interdisciplinary, transatlantic author group turns the most important carotid trial in years into practical guidance on patient selection, arch imaging and operator skill. Weakest: it is a narrative review, not a systematic synthesis, and rests largely on one trial whose absolute benefit was modest (primary outcome 2.8% with stenting versus 6.0% with medical therapy alone, as reported by TCTMD). Experts quoted by TCTMD on the original CREST-2 results were cautious: Martin Brown said 'if it's a real result, it's a very good one', but warned that less experienced hospitals and operators might not match CREST-2's results. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "TCTMD (coverage of the primary CREST-2 results, related)",
+     "title": "Long-Awaited CREST-2 Results Bolster Stents for Asymptomatic Carotid Stenosis",
+     "url": "https://www.tctmd.com/news/long-awaited-crest-2-results-bolster-stents-asymptomatic-carotid-stenosis",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 6,
+   "title": "Percutaneous Coronary Intervention of Aorto-Ostial Nonocclusive Coronary Lesions.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187130",
+   "doi": "10.1016/j.jcin.2026.10.028",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.028",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187130/",
+   "short_title": "PCI of aorto-ostial coronary lesions",
+   "summary": "This review summarises current evidence and expert practice for PCI of aorto-ostial nonocclusive coronary lesions, defined as stenoses of 50% or more within 3 to 5 mm of the coronary origin. Such lesions account for 2% to 5% of coronary stenoses and are a highly challenging subset of PCI. The authors explain that proximity to the aortic root exposes these lesions to complex biomechanical forces that promote calcification, elastic recoil and dynamic deformation, which complicate both lesion assessment and stent deployment. Despite advances in imaging and technique, outcomes remain suboptimal. Procedural challenges include a limited landing zone, guide catheter instability and motion, which require dedicated strategies for lesion preparation and for precise stent positioning. The authors argue that standardised, imaging-guided approaches are essential to improve both procedural success and long-term outcomes. As a review article, it reports no new patient data, and the abstract gives no outcome figures.",
+   "abstract_available": true,
+   "study_type": "State-of-the-art review",
+   "also_in": [],
+   "critique": "Best: a focused, practical review of a common technical problem that randomised trials barely cover, emphasising intravascular imaging, lesion preparation and precise stent positioning, all of which are directly useful in the catheter laboratory. Weakest: it is a narrative review, so its recommendations rest largely on registries, small series and expert opinion rather than randomised evidence, and the abstract gives neither outcome data nor a clear algorithm. Readers will need the full text to judge how well each technique, such as dedicated stent-positioning methods, is supported by data. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 7,
+   "title": "Nationwide Outcomes and Comparison of Devices Used for Percutaneous Patent Foramen Ovale Closure.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187142",
+   "doi": "10.1016/j.jcin.2026.10.030",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.030",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187142/",
+   "short_title": "Amplatzer versus GORE Cardioform PFO closure in Sweden",
+   "summary": "No abstract is available for this research letter, so no results are reported here. Damlin, Verouhis, Jurga and Settergren, from Sweden, compare the two main PFO closure devices, the Amplatzer PFO Occluder and the GORE CARDIOFORM Septal Occluder, in all adults in the Swedish Registry of Congenital Heart Disease who underwent closure after cryptogenic stroke from 2001 to 2023, linked to the national patient register. Outcomes include residual shunt on 1-year echocardiography, new atrial fibrillation and recurrent ischaemic stroke. See the full letter for the findings.",
+   "abstract_available": false,
+   "study_type": "Research letter, retrospective nationwide registry study (no abstract)",
+   "also_in": [],
+   "critique": "Without an abstract, only the design can be judged. Best: a nationwide, registry-linked cohort with 1-year echocardiography in every patient gives rare head-to-head, real-world device data. Weakest: it is retrospective and non-randomised, bubble-study protocols for grading residual shunt were not standardised, and the study spans two decades of changing practice, so device comparisons for rare outcomes such as stroke or atrial fibrillation will be imprecise. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 8,
+   "title": "Feasibility and Safety of Percutaneous Aortic Structural Therapy in Inoperable Endocarditis Patients.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187143",
+   "doi": "10.1016/j.jcin.2026.10.032",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.032",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187143/",
+   "short_title": "TAVR and valve-in-valve for inoperable endocarditis",
+   "summary": "No abstract is available for this research letter, so no results are reported here. Philip, Habib and colleagues in Marseille retrospectively studied 20 consecutive inoperable patients with infective endocarditis and a haemodynamic surgical indication, treated at a single tertiary centre between 2020 and 2026 with percutaneous aortic structural therapy: native-valve TAVR or aortic valve-in-valve. Active endocarditis is currently considered a contraindication to transcatheter valve therapy. Outcomes were adjudicated with VARC-3 definitions. It is the first ancillary study of the French RESCUE-ENDO registry initiative.",
+   "abstract_available": false,
+   "study_type": "Research letter, retrospective single-centre series (no abstract)",
+   "also_in": [],
+   "critique": "Without an abstract, only the design can be judged. Best: it addresses patients with almost no options, uses standardised VARC-3 endpoints, and goes beyond isolated case reports. Weakest: 20 selected patients from one experienced centre, studied retrospectively, cannot establish safety; there is no comparator group, and the risk of reinfecting a new valve implanted in an infected field needs much longer follow-up than a short series can give. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 9,
+   "title": "Bioprosthetic Valve Dysfunction After TAVR in Raphe-Type Bicuspid Aortic Stenosis: An AD-HOC Registry Substudy.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-14",
+   "pmid": "43187141",
+   "doi": "10.1016/j.jcin.2026.10.029",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.029",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43187141/",
+   "short_title": "valve dysfunction after TAVR in raphe-type bicuspid stenosis",
+   "summary": "No abstract is available for this research letter, so no results are reported here. Tartaglia, Khokhar, De Backer and colleagues from the international AD-HOC registry, which studies tapered, raphe-type bicuspid aortic valves treated with TAVR, examine bioprosthetic valve dysfunction after TAVR in this anatomy, where valve sizing and expansion are more difficult. See the full letter for the design and findings.",
+   "abstract_available": false,
+   "study_type": "Research letter, multicentre registry substudy (no abstract)",
+   "also_in": [],
+   "critique": "Without an abstract or accessible full text, only the topic and design can be judged. Best: a multicentre international registry from experienced bicuspid TAVR centres tackles durability, a key unknown as TAVR is offered to younger bicuspid patients. Weakest: registry data are observational, echocardiographic follow-up and core-lab adjudication may be incomplete, and a research letter gives limited methods detail, so how dysfunction was defined and how long patients were followed cannot be checked here. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 10,
+   "title": "Dynamic Coronary Microvascular Physiology During Atherectomy-Assisted PCI",
+   "journal": "JACC: Cardiovascular Interventions",
+   "date": "2026-12-15",
+   "pmid": null,
+   "doi": "10.1016/j.jcin.2026.10.042",
+   "link": "https://doi.org/10.1016/j.jcin.2026.10.042",
+   "pubmed_link": null,
+   "short_title": "microvascular physiology during atherectomy-assisted PCI",
+   "summary": "No abstract is available for this item, which is not yet indexed in PubMed and whose full text could not be accessed, so no results are reported here. Judging from its title, it examines how coronary microvascular physiology changes during PCI assisted by atherectomy, a question relevant to slow flow, periprocedural myocardial injury and the choice of debulking strategy in calcified lesions.",
+   "abstract_available": false,
+   "study_type": "Article (no abstract; not yet in PubMed)",
+   "also_in": [],
+   "critique": "Without an abstract, only the topic can be judged. Best: measuring physiology during atherectomy could show how much microvascular disturbance debulking causes, which matters when choosing between rotational, orbital and other techniques and when trying to prevent slow flow. Weakest: the study size, design, device mix and endpoints are unknown, physiological changes during a procedure may not translate into clinical outcomes, and any findings will need confirmation in larger cohorts with clinical follow-up. No independent commentary on this paper was found yet.",
+   "critique_sources": [],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
+   "journal": "The Lancet",
+   "date": "2026-12-14",
+   "pmid": "43186684",
+   "doi": "10.1016/s0140-6736(26)02412-8",
+   "link": "https://doi.org/10.1016/s0140-6736(26)02412-8",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43186684/",
+   "short_title": "reduced-dose alteplase for intermediate-risk pulmonary embolism: PEITHO-3",
+   "summary": "PEITHO-3, a double-blind, placebo-controlled trial at 58 hospitals in ten countries, randomised 800 patients with intermediate-risk pulmonary embolism (right ventricular dilatation, raised troponin and at least one clinical severity criterion) to reduced-dose alteplase (0.6 mg/kg, maximum 50 mg) or placebo, both with anticoagulation. The 30-day composite of death, haemodynamic decompensation or recurrent embolism occurred in 4% versus 5% (OR 0.69, 95.1% CI 0.34 to 1.38; P=0.29). Severe or life-threatening bleeding occurred in 2% versus none.",
+   "abstract_available": true,
+   "study_type": "Randomised, double-blind, placebo-controlled trial (PEITHO-3, NCT04430569)",
+   "also_in": [],
+   "relevance": "Directly relevant to pulmonary embolism response teams: reduced-dose systemic lysis did not beat anticoagulation alone and events were fewer than expected, leaving catheter-directed therapy trials to define reperfusion in this group."
+  },
+  {
+   "category": "general",
+   "rank": 2,
+   "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+   "journal": "Circulation",
+   "date": "2026-12-14",
+   "pmid": "43186068",
+   "doi": "10.1161/cir.0000000000001499",
+   "link": "https://doi.org/10.1161/cir.0000000000001499",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43186068/",
+   "short_title": "the 2026 multisociety guideline on hypertrophic cardiomyopathy",
+   "summary": "This 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR guideline updates the 2020 AHA/ACC guideline for the diagnosis and treatment of hypertrophic cardiomyopathy, a common genetic heart disease seen in populations worldwide, with new evidence. It rests on a literature search run from September to November 2022 across PubMed, EMBASE, the Cochrane Library, AHRQ and other databases, with relevant studies published up to May 2023 added during writing. The abstract lists no specific recommendations; the full document is needed for those.",
+   "abstract_available": true,
+   "study_type": "Clinical practice guideline",
+   "also_in": [
+    {
+     "journal": "JACC",
+     "doi": "10.1016/j.jacc.2026.10.060",
+     "link": "https://doi.org/10.1016/j.jacc.2026.10.060"
+    }
+   ],
+   "relevance": "An essential reference for anyone managing hypertrophic cardiomyopathy, including septal reduction referrals, though its evidence review closed in 2023."
+  },
+  {
+   "category": "general",
+   "rank": 3,
+   "title": "Outpatient Diuretic Intensification as an End Point in Heart Failure Trials.",
+   "journal": "Circulation",
+   "date": "2026-12-14",
+   "pmid": "43186066",
+   "doi": "10.1161/circulationaha.126.082926",
+   "link": "https://doi.org/10.1161/circulationaha.126.082926",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43186066/",
+   "short_title": "outpatient diuretic intensification as a heart failure trial end point",
+   "summary": "This review examines outpatient diuretic intensification (ODI) as an end point in heart failure trials. As event rates fall on modern therapy, trials need larger samples and longer follow-up. ODI predicts later hospitalisation and cardiovascular death, occurs earlier and more often, and in post hoc analyses did not materially change treatment effects. But it lacks a standard definition, is clinically heterogeneous, may dominate composites and is prone to ascertainment bias. The authors propose criteria for a qualifying ODI event.",
+   "abstract_available": true,
+   "study_type": "Review (trial methodology and regulatory science)",
+   "also_in": [],
+   "relevance": "Mainly of trial-methodology and regulatory interest, though it will shape how future heart failure drug and device trials are judged."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Management of Acute Ischemic Stroke: A Clinical Primer.",
+   "journal": "Circulation",
+   "pmid": "43186063",
+   "doi": "10.1161/circulationaha.126.080049",
+   "reason": "Clinical primer on management of acute ischaemic stroke (neurology, not cardiology; strict: when in doubt, leave it out)"
+  },
+  {
+   "title": "First-in-Human Fenestrated VenusP-Valve for Transcatheter Pulmonary Valve Replacement.",
+   "journal": "JACC: Cardiovascular Interventions",
+   "pmid": "43187144",
+   "doi": "10.1016/j.jcin.2026.09.032",
+   "reason": "First-in-human short report (3 authors, 4 pages, no abstract) of a fenestrated pulmonary valve; first-in-human/case-type items excluded (when in doubt, leave out)"
+  },
+  {
+   "title": "Midcavity Variant Stress Cardiomyopathy After Cranioplasty.",
+   "journal": "Circulation",
+   "pmid": "43186067",
+   "doi": "10.1161/circulationaha.126.083717",
+   "reason": "Single-case report (midcavity stress cardiomyopathy after cranioplasty), no abstract; case reports excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

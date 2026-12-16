@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-16",
+ "label": "Wednesday 16 December 2026",
+ "format": 2,
+ "journals": [
+  "EuroIntervention",
+  "JACC",
+  "Circulation"
+ ],
+ "window": {
+  "start": "2026-12-15",
+  "end": "2026-12-16",
+  "basis": "PubMed entry date 15–16 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-16T04:08",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 1
+  },
+  "JACC": {
+   "pubmed_in_window": 1,
+   "included": 2
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 1,
+   "included": 0
+  },
+  "Circulation": {
+   "pubmed_in_window": 1,
+   "included": 1
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "NEJM": {
+   "pubmed_in_window": 3,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 4,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 3,
+   "included": 0
+  }
+ },
+ "n_papers": 4,
+ "n_interventional": 1,
+ "n_general": 3,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Photon-counting detector computed tomography and interventional cardiology",
+   "journal": "EuroIntervention",
+   "date": "2026-12-15",
+   "pmid": null,
+   "doi": "10.4244/eij-d-26-00367",
+   "link": "https://doi.org/10.4244/eij-d-26-00367",
+   "pubmed_link": null,
+   "short_title": "a review of photon-counting CT for interventional cardiology",
+   "summary": "This expert review in EuroIntervention, from an international group including Patrick Serruys and Filippo Cademartiri, examines photon-counting detector computed tomography (PCD-CT) and what it may offer interventional cardiologists. Unlike conventional energy-integrating detector CT, PCD-CT uses semiconductor detectors that count and weigh individual X-ray photons, giving higher spatial resolution and true spectral imaging. This allows virtual monoenergetic images at different energy levels and material decomposition into colour-coded concentration maps. The authors argue that less blooming and beam-hardening artefact may improve the assessment of coronary calcification and in-stent lumen patency, while spectral data allow more detailed characterisation of plaque components and high-risk plaque features. They report that these advances have improved the classification of disease severity, for example with CAD-RADS, and have influenced CT-derived fractional flow reserve. They conclude that PCD-CT may help decisions from patient selection and risk stratification to procedural planning and follow-up. As a narrative review, its abstract reports no new data or numbers.",
+   "abstract_available": true,
+   "study_type": "Expert review",
+   "also_in": [],
+   "critique": "Best: a timely, practical synthesis from leading coronary CT and interventional groups, focused on questions that matter in the cath lab, such as calcium, stents and procedural planning, at a time when CT-guided PCI is gaining trial evidence. Weakest: it is a narrative expert review, so the selection of evidence is not systematic, and the abstract gives no figures on diagnostic accuracy, radiation dose, cost or outcomes. PCD-CT is still available in few centres, and much of the experience comes from early adopters. The senior author promoted the review in a Diagnostic Imaging blog post, which is not independent commentary. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "Diagnostic Imaging (blog post by the review's senior author, Filippo Cademartiri; not independent)",
+     "title": "Will PCCT Lead the Next Revolution in Interventional Cardiology?",
+     "url": "https://www.diagnosticimaging.com/view/will-pcct-lead-next-revolution-interventional-cardiology-",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "Epicardial Adipose Tissue Expansion and Myocardial Infiltration in Human Heart Failure.",
+   "journal": "Circulation",
+   "date": "2026-12-15",
+   "pmid": "43190330",
+   "doi": "10.1161/circulationaha.126.081002",
+   "link": "https://doi.org/10.1161/circulationaha.126.081002",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43190330/",
+   "short_title": "epicardial fat expansion and myocardial infiltration in heart failure",
+   "summary": "This Circulation study characterised epicardial adipose tissue (EAT) from 12 control donors and 54 patients with heart failure: 32 with dilated cardiomyopathy (DCM) and 22 with ischaemic heart disease (IHD). Over the left ventricle, mean EAT thickness was 1.12 mm in controls, 2.82 mm in DCM and 3.43 mm in IHD. Left ventricular myocardial infiltration was 7.45% in DCM and 6.35% in IHD versus 0.62% in controls. Single-nucleus sequencing highlighted pathways including lipotoxicity and the renin-angiotensin system.",
+   "abstract_available": true,
+   "study_type": "Human tissue study (histological, biochemical and single-nucleus transcriptomic)",
+   "also_in": [],
+   "relevance": "Mainly of mechanistic interest, though it supports epicardial fat as a possible treatment target in heart failure."
+  },
+  {
+   "category": "general",
+   "rank": 2,
+   "title": "GLP-1RAs and Risk of Sight-Threatening Ocular Complications and Optic Nerve Dysfunction in Obesity",
+   "journal": "JACC",
+   "date": "2026-12-15",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.09.1843",
+   "link": "https://doi.org/10.1016/j.jacc.2026.09.1843",
+   "pubmed_link": null,
+   "short_title": "GLP-1 receptor agonists and eye safety in obesity",
+   "summary": "This JACC cohort study used Epic Cosmos records to compare 456,593 propensity-matched pairs of adults with obesity starting a GLP-1 receptor agonist or another antiobesity drug. Over a median 27 months, GLP-1RAs were not associated with sight-threatening ophthalmic complications (HR 1.01, 95% CI 0.95 to 1.06). Optic nerve dysfunction was modestly increased (HR 1.13, 95% CI 1.06 to 1.21), about 22 extra cases per 100,000 at 1 year. NAION was not significantly increased (HR 1.13, 95% CI 0.84 to 1.53).",
+   "abstract_available": true,
+   "study_type": "Retrospective new-user, active-comparator cohort study (propensity score matched)",
+   "also_in": [],
+   "relevance": "Useful reassurance when prescribing GLP-1 receptor agonists to cardiac patients with obesity, with a small neuro-ophthalmic signal worth knowing about."
+  },
+  {
+   "category": "general",
+   "rank": 3,
+   "title": "Explaining Sex Differences in Patient-Reported Health Status in Heart Failure",
+   "journal": "JACC",
+   "date": "2026-12-15",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.053",
+   "link": "https://doi.org/10.1016/j.jacc.2026.10.053",
+   "pubmed_link": null,
+   "short_title": "explaining sex differences in heart failure health status",
+   "summary": "No abstract is available for this research letter in JACC, by Kelly Schlendorf, Justin Bachmann and colleagues, so no results are reported here. Based on its title, it examines why patient-reported health status, meaning the symptoms, physical limitations and quality of life that patients report themselves, differs between women and men with heart failure, and which factors might explain that gap. The full text is paywalled and was not read.",
+   "abstract_available": false,
+   "study_type": "Research letter",
+   "also_in": [],
+   "relevance": "Mainly of heart failure and outcomes-research interest, with limited direct relevance to interventional practice."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Rethinking Myocarditis Through Genetics",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.051",
+   "reason": "Viewpoint (no abstract) on genetics in myocarditis; opinion pieces excluded"
+  },
+  {
+   "title": "A Blurred Picture",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.10.073",
+   "reason": "Editorial comment (no abstract) on the GLP-1RA ocular safety study; editorials excluded"
+  },
+  {
+   "title": "From Diagnostic Yield to Rule-Out Safety in TARTAN-HF",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.08.053",
+   "reason": "Letter (1 author, e-pages) on TARTAN-HF; letters excluded"
+  },
+  {
+   "title": "AI for JACC Authors",
+   "journal": "JACC",
+   "pmid": null,
+   "doi": "10.1016/j.jacc.2026.11.116",
+   "reason": "Editor's Page on responsible AI use in publishing; editorial, not cardiology research"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

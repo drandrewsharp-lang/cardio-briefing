@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-17",
+ "label": "Thursday 17 December 2026",
+ "format": 2,
+ "journals": [
+  "JACC",
+  "Circulation: Cardiovascular Interventions",
+  "JAMA Cardiology"
+ ],
+ "window": {
+  "start": "2026-12-16",
+  "end": "2026-12-17",
+  "basis": "PubMed entry date 16–17 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-17T09:08",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "JACC": {
+   "pubmed_in_window": 7,
+   "included": 1
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "Circulation": {
+   "pubmed_in_window": 0,
+   "included": 0
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed_in_window": 2,
+   "included": 2
+  },
+  "JAMA Cardiology": {
+   "pubmed_in_window": 8,
+   "included": 2
+  },
+  "NEJM": {
+   "pubmed_in_window": 19,
+   "included": 0
+  },
+  "The Lancet": {
+   "pubmed_in_window": 6,
+   "included": 0
+  },
+  "JAMA": {
+   "pubmed_in_window": 10,
+   "included": 0
+  }
+ },
+ "n_papers": 5,
+ "n_interventional": 2,
+ "n_general": 3,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Prognostic and Diagnostic Value of Quantitative Coronary Blood Flow Responses During Low-Dose Acetylcholine Testing.",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-12-16",
+   "pmid": "43196194",
+   "doi": "10.1161/circinterventions.126.017284",
+   "link": "https://doi.org/10.1161/circinterventions.126.017284",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43196194/",
+   "short_title": "coronary blood flow patterns during acetylcholine testing",
+   "summary": "This single-centre retrospective study in Circulation: Cardiovascular Interventions asked whether quantifying the coronary blood flow response to acetylcholine adds prognostic information in patients with angina and nonobstructive coronary arteries. Consecutive patients underwent coronary reactivity testing, with blood flow measured by Doppler wire during escalating intracoronary acetylcholine doses. Responses were grouped into four trajectories: normal (at least a 50% increase at maximal dose), abrupt drop (at least 50% increase at low dose, then a fall at 40 micrograms), flat (0 to 50% increase at any dose) and immediate drop (flow below baseline at all doses). Among 1,331 patients, median age 52 and 70.5% women, 47% had a normal response, 33% flat, 13% immediate drop and 7% abrupt drop. The outcome was cardiovascular death, myocardial infarction or heart failure. Event rates differed across groups (P<0.001), highest with abrupt drop, which remained independently associated with events after adjusting for clinical risk factors and coronary flow reserve (HR 3.4, 95% CI 1.8 to 6.3).",
+   "abstract_available": true,
+   "study_type": "Single-centre retrospective cohort",
+   "also_in": [],
+   "critique": "Best: a large consecutive cohort with invasive Doppler flow measurement, a hard composite endpoint, competing-risk analysis and adjustment for coronary flow reserve, suggesting the abrupt-drop pattern adds information beyond standard testing. Weakest: it is retrospective and single-centre, from a highly specialised programme; the four trajectories were defined by the investigators and need external validation; and only 7% of patients had the high-risk phenotype, so the hazard ratio has a wide interval. The abstract gives no follow-up duration or absolute event rates, and Doppler-wire testing is not routine in most labs. The work was presented earlier as a conference abstract. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "Circulation (AHA 2026 conference abstract of the same study; not commentary)",
+     "title": "Abstract 15454: Prognostic and Diagnostic Value of Quantitative Coronary Blood Flow Responses During Low-Dose Acetylcholine Testing",
+     "url": "https://www.ahajournals.org/doi/10.1161/circ.154.suppl_1.15454",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "interventional",
+   "rank": 2,
+   "title": "Intravascular Imaging in Acute Coronary Syndrome: An Evidence-Based Guiding Strategy.",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-12-16",
+   "pmid": "43196185",
+   "doi": "10.1161/circinterventions.126.016759",
+   "link": "https://doi.org/10.1161/circinterventions.126.016759",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43196185/",
+   "short_title": "a guide to intravascular imaging in acute coronary syndrome",
+   "summary": "This review in Circulation: Cardiovascular Interventions, by Andreasen, Holck, Christiansen and colleagues, sets out an evidence-based strategy for using intravascular imaging in patients presenting with acute coronary syndrome. The authors start from the point that appropriate evaluation and management in acute coronary syndrome depend on accurately characterising both the culprit lesion and the nonculprit lesions. They describe intravascular ultrasound and optical coherence tomography as having become important tools in interventional treatment, because they give insight into lesion morphology and into stent treatment, information that the angiogram alone cannot provide. The review summarises the current evidence for intravascular imaging in acute coronary syndrome and offers practical guidance on how to implement it in everyday clinical practice. In this setting, that covers two linked questions: identifying what caused the event, and optimising the result of stenting. As a narrative review, its short abstract reports no new data, patient numbers or effect sizes, so no figures are given here.",
+   "abstract_available": true,
+   "study_type": "Narrative review",
+   "also_in": [],
+   "critique": "Best: a practical, guidance-oriented synthesis on a question that matters daily in the cath lab, since imaging-guided PCI now has strong randomised and meta-analytic support, and acute coronary syndrome is where culprit identification and nonculprit assessment are hardest from the angiogram alone. Weakest: it is a narrative rather than systematic review, so the choice of evidence reflects the authors' judgement, and the short abstract gives no sense of how it handles cost, procedure time, thrombus-laden lesions or limited access to imaging in many labs. Similar reviews and an EAPCI expert consensus document already cover this ground. No independent commentary on this paper was found yet.",
+   "critique_sources": [
+    {
+     "outlet": "European Heart Journal (EAPCI expert consensus, 2019; related, not about this paper)",
+     "title": "Clinical use of intracoronary imaging. Part 2: acute coronary syndromes, ambiguous coronary angiography findings, and guiding interventional decision-making",
+     "url": "https://academic.oup.com/eurheartj/article/40/31/2566/5491794",
+     "kind": "related"
+    },
+    {
+     "outlet": "npj Cardiovascular Health (2025 review; related, not about this paper)",
+     "title": "Intravascular imaging for acute coronary syndrome",
+     "url": "https://www.nature.com/articles/s44325-025-00052-y",
+     "kind": "related"
+    }
+   ],
+   "commentary_found": false
+  },
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "Catheter Ablation for Asymptomatic Atrial Fibrillation: The ASYM Randomized Clinical Trial.",
+   "journal": "JAMA Cardiology",
+   "date": "2026-12-16",
+   "pmid": "43197424",
+   "doi": "10.1001/jamacardio.2026.5737",
+   "link": "https://doi.org/10.1001/jamacardio.2026.5737",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43197424/",
+   "short_title": "ablation for asymptomatic atrial fibrillation, the ASYM trial",
+   "summary": "ASYM, an open-label trial in JAMA Cardiology at 8 Japanese centres, randomised 60 patients with asymptomatic atrial fibrillation (median age 72) to pulmonary vein isolation or conventional management without ablation. Atrial tachyarrhythmia recurrence at 1 year, after a 90-day blanking period, occurred in 40.0% versus 96.7% (HR 0.16, 95% CI 0.08 to 0.33). Ablation also reduced AF burden, left atrial diameter and BNP, and improved quality-of-life scores, though these secondary endpoints were exploratory.",
+   "abstract_available": true,
+   "study_type": "Multicentre open-label randomised superiority trial",
+   "also_in": [],
+   "relevance": "A very small trial with a rhythm rather than clinical endpoint (an accompanying JAMA Cardiology editorial calls ablation here 'not ready for prime time'), so mainly of electrophysiology interest."
+  },
+  {
+   "category": "general",
+   "rank": 2,
+   "title": "Risk Factor Architecture Across Cardiovascular Disease Presentations.",
+   "journal": "JACC",
+   "date": "2026-12-03",
+   "pmid": "43196879",
+   "doi": "10.1016/j.jacc.2026.10.001",
+   "link": "https://doi.org/10.1016/j.jacc.2026.10.001",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43196879/",
+   "short_title": "shared and disease-specific cardiovascular risk factors",
+   "summary": "This JACC analysis of 459,737 UK Biobank participants free of cardiovascular disease compared 12 risk factors across 9 atherosclerotic and nonatherosclerotic conditions. Over a median 13.3 years, 73,349 developed at least one. Age, male sex, smoking and four biomarkers were linked to every condition: high-sensitivity CRP (composite HR 1.39, 95% CI 1.35 to 1.42), creatinine-cystatin C eGFR (1.37), urine albumin-to-creatinine ratio (1.26) and lipoprotein(a) (1.20). Hypertension, obesity, diabetes and non-HDL cholesterol were more disease specific.",
+   "abstract_available": true,
+   "study_type": "Prospective cohort analysis (UK Biobank)",
+   "also_in": [],
+   "relevance": "Supports inflammation, kidney markers and lipoprotein(a) as broad cardiovascular risk signals; mainly of prevention interest."
+  },
+  {
+   "category": "general",
+   "rank": 3,
+   "title": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
+   "journal": "JAMA Cardiology",
+   "date": "2026-12-16",
+   "pmid": "43197428",
+   "doi": "10.1001/jamacardio.2026.5721",
+   "link": "https://doi.org/10.1001/jamacardio.2026.5721",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43197428/",
+   "short_title": "remote physical activity nudges in older women, the WHISH trial",
+   "summary": "WHISH, in JAMA Cardiology, randomised 49,331 women aged 66 to 99 (mean 79.7) from the Women's Health Initiative to a remotely delivered, light-touch physical activity programme of newsletters, emails and automated calls, or usual activity. Over a median 8.7 years the intervention group reported slightly more walking (3.2%) and less sitting (1.5%), but major cardiovascular events did not differ (annual 2.88% vs 2.92%; HR 0.99, 95% CI 0.95 to 1.02). Non-cardiovascular death and hip fracture rates were similar.",
+   "abstract_available": true,
+   "study_type": "Pragmatic randomised clinical trial (randomised consent design)",
+   "also_in": [],
+   "relevance": "A large neutral trial showing that low-intensity remote nudges do not prevent cardiovascular events in older women; mainly of prevention interest."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Direct-to-Consumer Cardiovascular Testing: Who Is Accountable for the Result?",
+   "journal": "JACC",
+   "pmid": "43196878",
+   "doi": "10.1016/j.jacc.2026.11.126",
+   "reason": "Opinion piece (no abstract) on accountability for direct-to-consumer testing; viewpoints excluded"
+  },
+  {
+   "title": "2026 ACC Advanced Training Statement on Cardio-Oncology: A Report of the ACC Competency Management Committee.",
+   "journal": "JACC",
+   "pmid": "43196876",
+   "doi": "10.1016/j.jacc.2026.10.071",
+   "reason": "ACC advanced training statement on cardio-oncology (no abstract); professional competency document, not research"
+  },
+  {
+   "title": "Catheter Ablation for Asymptomatic Atrial Fibrillation-Not Ready for Prime Time.",
+   "journal": "JAMA Cardiology",
+   "pmid": "43197463",
+   "doi": "10.1001/jamacardio.2026.5957",
+   "reason": "Editorial on the ASYM trial; editorials excluded"
+  },
+  {
+   "title": "Translating Physical Activity Change to Cardiovascular Disease Prevention.",
+   "journal": "JAMA Cardiology",
+   "pmid": "43197454",
+   "doi": "10.1001/jamacardio.2026.5960",
+   "reason": "Editorial on the WHISH trial; editorials excluded"
+  },
+  {
+   "title": "What to Know About the New Cardiovascular Disease Prevention Guidelines.",
+   "journal": "JAMA",
+   "pmid": "43197655",
+   "doi": "10.1001/jama.2026.28272",
+   "reason": "JAMA Medical News article on prevention guidelines; news excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}

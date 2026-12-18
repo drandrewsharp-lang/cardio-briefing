@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-18",
+ "label": "Friday 18 December 2026",
+ "format": 2,
+ "journals": [
+  "JACC",
+  "Circulation: Cardiovascular Interventions"
+ ],
+ "window": {
+  "start": "2026-12-17",
+  "end": "2026-12-18",
+  "basis": "PubMed entry date 17–18 Dec 2026 inclusive; Crossref/feed online date for papers not yet in PubMed"
+ },
+ "generated_at": "2026-12-18T09:06",
+ "counts": {
+  "EuroIntervention": {
+   "pubmed": 0,
+   "feed": 0,
+   "crossref": 0,
+   "selected": 0
+  },
+  "JACC": {
+   "pubmed": 1,
+   "feed": 0,
+   "crossref": 1,
+   "selected": 1
+  },
+  "JACC: Cardiovascular Interventions": {
+   "pubmed": 0,
+   "feed": 0,
+   "crossref": 0,
+   "selected": 0
+  },
+  "Circulation": {
+   "pubmed": 1,
+   "feed": 0,
+   "crossref": 2,
+   "selected": 0
+  },
+  "Circulation: Cardiovascular Interventions": {
+   "pubmed": 2,
+   "feed": 0,
+   "crossref": 4,
+   "selected": 2
+  },
+  "JAMA Cardiology": {
+   "pubmed": 0,
+   "feed": 0,
+   "crossref": 0,
+   "selected": 0
+  },
+  "NEJM": {
+   "pubmed": 0,
+   "feed": 6,
+   "crossref": 0,
+   "selected": 0
+  },
+  "The Lancet": {
+   "pubmed": 18,
+   "feed": 2,
+   "crossref": 22,
+   "selected": 0
+  },
+  "JAMA": {
+   "pubmed": 9,
+   "feed": 9,
+   "crossref": 9,
+   "selected": 0
+  }
+ },
+ "n_papers": 3,
+ "n_interventional": 2,
+ "n_general": 1,
+ "papers": [
+  {
+   "category": "interventional",
+   "rank": 1,
+   "title": "Invasive Coronary Function Testing in Patients With Ischemia With Nonobstructive Coronary Arteries: Initial Findings From the DISCOVER INOCA Registry.",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-12-17",
+   "pmid": "43202367",
+   "doi": "10.1161/circinterventions.126.016970",
+   "link": "https://doi.org/10.1161/circinterventions.126.016970",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43202367/",
+   "short_title": "invasive coronary function testing in DISCOVER INOCA",
+   "summary": "This prospective multicentre registry in Circulation: Cardiovascular Interventions evaluated the diagnostic yield and safety of standardized invasive coronary function testing across nine US centres in patients with suspected ischaemic heart disease and nonobstructive coronary arteries. Protocol-guided testing combined acetylcholine vasoreactivity testing, bolus thermodilution for coronary microvascular dysfunction, and intravascular imaging, with independent adjudication of procedural complications and 30-day outcomes. Among 500 enrolled patients (mean age 56.9 years, 78% female) with a high baseline symptom burden (mean summary score 53.7), comprehensive testing was completed in 99%. A clinical vasomotor disorder was identified in 94%: vasospastic angina in 36.0%, coronary microvascular dysfunction in 16.8%, mixed microvascular dysfunction and vasospastic angina in 27.8%, and other disorders including myocardial bridging in 13.8%. Endothelial dysfunction was present in 32%, while 5.6% had normal physiology. Testing changed the pre-procedure diagnosis in 89%. Procedural serious adverse events occurred in 1.4%, and 30-day major adverse cardiovascular events in 1.8%.",
+   "abstract_available": true,
+   "study_type": "prospective multicentre registry",
+   "also_in": [],
+   "critique": "The main strengths are prospective multicentre enrolment, 99% completion of comprehensive protocol-guided testing, independent event adjudication, and strong female representation at 78%. Covering the ACC 2026 presentation of these findings, Medscape quoted ACC discussant Stacey Rosen calling invasive testing safe, feasible, and important, while noting slow clinical adoption. In Healio, immediate past ACC president Christopher Kramer highlighted the breadth of underlying mechanisms but warned that effective targeted therapies remain unproven, with no randomised trials. Weaknesses include the single-arm registry design without a non-invasive comparator, 30-day follow-up only, selective US specialist centres limiting generalisability, and a non-trivial 1.4% procedural serious adverse event rate.",
+   "commentary_found": true,
+   "critique_sources": [
+    {
+     "outlet": "Medscape",
+     "title": "Comprehensive Workup Yields Diagnosis in Most Nonobstructive Chest Pain",
+     "url": "https://www.medscape.com/viewarticle/comprehensive-workup-yields-diagnosis-most-nonobstructive-2026a10009je",
+     "kind": "about_paper"
+    },
+    {
+     "outlet": "Healio",
+     "title": "Studies shed light on diagnosis of heart disease without blocked arteries",
+     "url": "https://www.healio.com/news/cardiology/20260417/studies-shed-light-on-diagnosis-of-heart-disease-without-blocked-arteries",
+     "kind": "about_paper"
+    }
+   ]
+  },
+  {
+   "category": "interventional",
+   "rank": 2,
+   "title": "Relationship Between CK-MB and High-Sensitivity Cardiac Troponin After PCI and the Impact on the Diagnosis of Periprocedural MI: Insights From the Multivessel TALENT Trial.",
+   "journal": "Circulation: Cardiovascular Interventions",
+   "date": "2026-12-17",
+   "pmid": "43202370",
+   "doi": "10.1161/circinterventions.126.017263",
+   "link": "https://doi.org/10.1161/circinterventions.126.017263",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43202370/",
+   "short_title": "CK-MB versus high-sensitivity troponin for periprocedural MI after PCI",
+   "summary": "This post hoc analysis of the Multivessel TALENT trial in Circulation: Cardiovascular Interventions examined post-PCI creatine kinase-MB versus high-sensitivity cardiac troponin and their impact on periprocedural myocardial infarction diagnosis. Across 969 PCI procedures in 657 patients with paired measurements, investigators used linear regression and compared periprocedural MI across SCAI, ARC-2, and Fourth Universal Definition criteria, assessing SCAI with CK-MB or troponin alone. Paired troponin T and CK-MB were available in 67.1% (441 patients), and troponin I with CK-MB in 32.9% (216 patients). CK-MB thresholds of 5 and 10 times the upper limit of normal corresponded to troponin T levels of 29 and 59 times normal, but troponin I levels of 101 and 266 times normal. Under the purely biomarker-based SCAI definition, periprocedural MI was much higher with troponin I than CK-MB (15.6% versus 1.7%, P<0.001), whereas troponin T matched CK-MB (1.9% versus 1.0%, P=0.114).",
+   "abstract_available": true,
+   "study_type": "post hoc trial analysis",
+   "also_in": [],
+   "critique": "A key strength is the paired post-PCI measurement of CK-MB alongside both high-sensitivity troponin T and troponin I within a contemporary multivessel PCI trial, directly exposing the stark divergence between troponin assays when applying unchanged SCAI thresholds. However, this is a post hoc analysis with a modest sample size, particularly in the troponin I subgroup of 216 patients, and the abstract reports no clinical outcome or mortality correlation to establish which thresholds are prognostically meaningful. Assay-specific differences across manufacturers and multivessel trial selection may also limit broader generalisability. No independent commentary on this paper was found yet.",
+   "commentary_found": false,
+   "critique_sources": []
+  },
+  {
+   "category": "general",
+   "rank": 1,
+   "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology.",
+   "journal": "JACC",
+   "date": "2026-12-17",
+   "pmid": "43203162",
+   "doi": "10.1016/j.jacc.2026.11.127",
+   "link": "https://doi.org/10.1016/j.jacc.2026.11.127",
+   "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43203162/",
+   "short_title": "2026 ACC scientific statement on pharmacologic management of MI",
+   "summary": "This 2026 American College of Cardiology scientific statement in JACC provides practical consensus recommendations for acute and secondary-prevention pharmacotherapy in myocardial infarction. It reviews individualized antiplatelet therapy, procedural anticoagulation during PCI, fibrinolysis in pharmacoinvasive systems, early intensive lipid-lowering, ejection-fraction-guided beta-blockers, and RAAS inhibition for high-risk patients, alongside newer adjuncts including SGLT2 inhibitors, GLP-1 receptor agonists, colchicine, transfusion strategies, influenza vaccination, and smoking cessation. It emphasises early individualized evidence-based care and highlights gaps in antithrombotic duration and cardiometabolic timing.",
+   "abstract_available": true,
+   "study_type": "scientific statement",
+   "also_in": [],
+   "relevance": "A useful quick reference for post-MI prescribing and procedural antithrombotic strategy, though European and Irish practice primarily follows ESC guidelines."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "New Guidelines Usher in the Era of \"Code ICH\".",
+   "journal": "Circulation",
+   "pmid": "43202359",
+   "doi": "10.1161/circulationaha.126.084245",
+   "reason": "Perspective/commentary on intracerebral hemorrhage (stroke) guidelines; non-cardiology and commentary excluded"
+  },
+  {
+   "title": "What Is Hypertrophic Cardiomyopathy?",
+   "journal": "JAMA",
+   "pmid": "43203464",
+   "doi": "10.1001/jama.2026.24162",
+   "reason": "JAMA Patient Page (patient education summary, no abstract); non-research excluded"
+  }
+ ],
+ "files": {
+  "spoken_script": "spoken_script.txt",
+  "written_digest": "written_digest.md"
+ }
+}
